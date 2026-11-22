@@ -25,7 +25,7 @@
 \newcommand{\figblock}[3]{%
   \begin{figure*}[!tbp]
     \centering
-    \includegraphics[width=148mm]{#1}
+    \includegraphics[width=158mm]{#1}
     \caption{#2}\label{#3}
   \end{figure*}%
 }
@@ -49,38 +49,44 @@ Rest-frame ultraviolet luminosity functions (UV LFs) and galaxy clustering at
 $z \gtrsim 6$ probe primordial density fluctuations down to comoving scales
 $k \sim 1$--$30\,h\,\mathrm{Mpc}^{-1}$. Previous analytic treatments at fixed
 large-scale scalar amplitude $A_s$ can suffer from an artificial $z=10$
-minimum---excluding even the concordance power-law (PL) cosmology---when
-paired with uncalibrated analytic halo mass functions (HMFs) and zero UV
-magnitude scatter. Here we bridge $N$-body simulations and semi-analytic
-high-redshift galaxy inference within a unified \textit{Planck}~2018 fixed-$A_s$
-framework. We calibrate the Despali \textit{et al.}~(2016) $M_{200\mathrm{m}}$
-HMF against spherical-overdensity (\textsc{SOAP}) halo catalogs across a
-multi-box suite ($L = 25, 128,$ and $256\,h^{-1}\mathrm{Mpc}$) comprising $224$
-halo-mass bins over peak heights $\nu \in [1.01, 5.30]$ and redshifts
-$z \simeq 2.0$--$11.7$. A two-parameter log-linear correction clipped over
-$\nu \in [1.3, 5.5]$ reduces the global HMF fractional root-mean-square
-(RMS) error from $45.69\%$ to $10.56\%$ ($8.93\%$ on the $25\,h^{-1}\mathrm{Mpc}$
-box and $12.02\%$ on the $128/256\,h^{-1}\mathrm{Mpc}$ boxes), while
-leave-one-model-out cross-validation maintains $11.11\%$--$11.86\%$ held-out
-accuracy across PL and blue-tilted (BT) spectra. Across seven profile-likelihood
-ablation grids ($930$ models each) and three converged Markov chain Monte Carlo
-(MCMC) ensembles ($\widehat{R} \le 1.0080$, $\mathrm{ESS} \ge 716$), replacing
-Reed~(2007) with the \textsc{SOAP}-calibrated HMF and adding UV scatter
-$\sigma_{\rm UV}$ eliminates the spurious PL exclusion ($\Delta\chi^2_{\rm min}
-= +9.36 \to +1.37$). Under the $34$-point $z=6$--$10$ compilation, the
-conditional $95\%$ upper bound at break scale $k_p = 1.0\,h\,\mathrm{Mpc}^{-1}$
-tightens to $m_{s,95} = 1.401$ ($1.881$ at $k_p = 2.0\,h\,\mathrm{Mpc}^{-1}$).
-Extending the data to $z=5.9$--$12.5$ ($48$ points, SMC dust) yields
-$m_{s,95}(k_p=1.0) = 1.860$, whereas adding realistic survey block cosmic
-variance and redshift-evolving star-formation efficiency ($\gamma_z$) stabilizes
-the bound at $m_{s,95}(k_p=1.0) = 2.325$ ($2.687$ at $k_p=2.0$), changing by
-only $0.002$ relative to the legacy $25$-box calibration. Independently, JWST
-JADES galaxy clustering ($z=5.5$--$10.6$) favors a mild blue tilt via the
-galaxy bias prior ($b = 9.55^{+0.85}_{-1.96}$ and $A_w = 2.71^{+0.49}_{-1.01}$
-at $z=10.6$ versus observed $9.80 \pm 1.74$ and $2.50 \pm 1.10$), while
-direct $256\,h^{-1}\mathrm{Mpc}$ halo-bias measurements confirm linear-scale
-contrast invariance between BT and PL cosmologies ($b_{\rm BT1}/b_{\rm PL}$
-consistent within $0.26\sigma$ and $b_{\rm BT10}/b_{\rm PL}$ within $0.16\sigma$).
+minimum (excluding even the concordance power-law, PL, cosmology) when paired
+with uncalibrated analytic halo mass functions (HMFs) and zero UV magnitude
+scatter. Here we bridge $N$-body simulations and semi-analytic high-redshift
+galaxy inference within a unified \textit{Planck}~2018 fixed-$A_s$ framework. We
+calibrate the Despali \textit{et al.}~(2016) $M_{200\mathrm{m}}$ HMF against
+spherical-overdensity (\textsc{SOAP}) halo catalogs across a multi-box suite
+($L = 25, 128,$ and $256\,h^{-1}\mathrm{Mpc}$) comprising $224$ halo-mass bins
+over peak heights $\nu \in [1.01, 5.30]$ and redshifts $z \simeq 2.0$--$11.7$.
+A two-parameter log-linear correction clipped over $\nu \in [1.3, 5.5]$ reduces
+the global HMF fractional root-mean-square (RMS) error from $45.69\%$ to
+$10.56\%$ ($8.93\%$ on the $25\,h^{-1}\mathrm{Mpc}$ box and $12.02\%$ on the
+$128/256\,h^{-1}\mathrm{Mpc}$ boxes), while leave-one-model-out
+cross-validation maintains $11.11\%$--$11.86\%$ held-out accuracy across PL and
+blue-tilted (BT) spectra. Across eight profile-likelihood ablation grids ($930$
+models each) and three converged Markov chain Monte Carlo (MCMC) ensembles with
+aliasing-free uniform random thinning ($\widehat{R} \le 1.0080$,
+$\mathrm{ESS} \ge 716$, $N_{\rm steps}/\max\tau \ge 11.2$), replacing Reed~(2007)
+with the \textsc{SOAP}-calibrated HMF and adding UV scatter $\sigma_{\rm UV}$
+eliminates the spurious PL exclusion ($\Delta\chi^2_{\rm vs\,min} = +9.36 \to
++1.37$). Under the $34$-point $z=6$--$10$ compilation, the conditional $95\%$
+credible upper bound at break scale $k_p = 1.0\,h\,\mathrm{Mpc}^{-1}$ tightens
+to $m_{s,95} = 1.401$ ($1.881$ at $k_p = 2.0\,h\,\mathrm{Mpc}^{-1}$). Extending
+the dataset to $z=5.9$--$12.5$ ($48$ points, SMC dust) yields
+$m_{s,95}(k_p=1.0) = 1.860$, whereas adding survey block cosmic variance
+(\texttt{Block CV}) and redshift-evolving star-formation efficiency ($\gamma_z$)
+stabilizes the bound at $m_{s,95}(k_p=1.0) = 2.325$ ($2.687$ at $k_p=2.0$;
+consistent within $\le 0.01$ across the one-sided $m_s \ge n_s$ prior).
+Independently, our fixed-$A_s$ Limber bridge ($N(z) \propto n_{\rm gal}\,\mathrm{d}V/\mathrm{d}z$)
+matches JWST/JADES galaxy clustering ($z=5.5$--$10.6$): the fiducial
+\texttt{ext\_blockcv\_zevol} posterior predicts $b = 9.51^{+0.84}_{-2.17}$ and
+$A_w = 2.75^{+0.51}_{-1.14}$ at $z=10.6$ (versus observed $9.80 \pm 1.74$ and
+$2.50 \pm 1.10$; six-bin $\chi^2_b = 8.63$), while the benchmark \texttt{BT1}
+spectrum ($k_p=1, m_s=1.5$) achieves $\chi^2_b = 2.57$ (versus $7.09$ for PL)
+by shifting UV-selected galaxies into more massive host halos. Direct
+$256\,h^{-1}\mathrm{Mpc}$ halo-bias measurements confirm linear-scale contrast
+invariance between BT and PL cosmologies ($(b_{\rm BT1}/b_{\rm PL})_{\rm lin/matched} =
+1.003$ within $0.26\sigma$ and $(b_{\rm BT10}/b_{\rm PL})_{\rm lin/matched} = 1.000$
+within $0.16\sigma$).
 \end{abstract}
 
 \maketitle
@@ -97,9 +103,9 @@ scales ($k \gtrsim 1\,h\,\mathrm{Mpc}^{-1}$), the primordial spectrum remains
 much less constrained and is directly relevant to the assembly of the first
 galaxies observed by \textit{Hubble} and the \textit{James Webb Space
 Telescope} (JWST)~\cite{Bouwens2021,Donnan2024,Parashari23JWSTPPS,Hira24bluetilt}.
-A localized enhancement above a break wavenumber $k_p$—often modeled as a
+A localized enhancement above a break wavenumber $k_p$, often modeled as a
 continuous broken power law with small-scale scalar spectral index
-$m_s$~\cite{Hira24bluetilt,Parashari23JWSTPPS}—accelerates early halo
+$m_s$~\cite{Hira24bluetilt,Parashari23JWSTPPS}, accelerates early halo
 collapse and modifies both the abundance and spatial clustering of early
 galaxies.
 
@@ -119,8 +125,8 @@ cosmological $N$-body simulations~\cite{Planck2018,Schaller2024SWIFT}.
 
 Even under a consistent fixed-$A_s$ convention, forward models of the UV
 luminosity function (UV LF) remain vulnerable to modeling artifacts. Standard
-analytic or semi-empirical HMF fits—such as Sheth--Tormen~\cite{ShethTormen1999},
-Reed \textit{et al.}~\cite{Reed2007}, and Despali \textit{et al.}~\cite{Despali2016}—can
+analytic or semi-empirical HMF fits (such as Sheth--Tormen~\cite{ShethTormen1999},
+Reed \textit{et al.}~\cite{Reed2007}, and Despali \textit{et al.}~\cite{Despali2016}) can
 deviate by $20\%$--$80\%$ from modern spherical-overdensity ($M_{200\mathrm{m}}$)
 simulation catalogs at the rare peak heights ($\nu \gtrsim 3$) relevant to bright
 $z \gtrsim 9$ galaxies, particularly under blue-tilted spectra whose effective
@@ -142,15 +148,17 @@ $224$-bin HMF calibration spanning $\nu \in [1.01, 5.30]$, validating
 out-of-sample transferability between PL and BT spectra via leave-one-model-out
 (LOMO) tests and confirming that the linear-scale halo bias contrast between BT
 and PL runs is preserved.
-\item We evaluate seven controlled profile-likelihood ablations over $(k_p, m_s)$
+\item We evaluate eight controlled profile-likelihood ablations over $(k_p, m_s)$
 that step systematically from the uncalibrated $34$-point $z=6$--$10$ setup to
 a homogenized $48$-point $z=5.9$--$12.5$ compilation~\cite{Bouwens2021,Donnan2024}
 incorporating \textsc{SOAP}-calibrated HMFs, $\sigma_{\rm UV}$ scatter, dust
-attenuation, block cosmic variance covariance, and redshift evolution $\gamma_z$.
+attenuation, block cosmic variance covariance, and redshift evolution $\gamma_z$,
+supplemented by targeted checks on legacy cosmology homogenization, dust/bound
+saturation, and $z\ge 9$-only cosmic variance.
 \item We run three converged Bayesian MCMC analyses ($\widehat{R} \le 1.0080$,
-$\mathrm{ESS} \ge 716$) and compute posterior-predictive galaxy bias $b(z)$
-and angular clustering amplitudes $A_w(z)$ against JWST/JADES clustering
-measurements at $z=5.5$--$10.6$~\cite{Dalmasso2024}.
+$\mathrm{ESS} \ge 716$, $N_{\rm steps}/\max\tau \ge 11.2$) and compute
+posterior-predictive galaxy bias $b(z)$ and angular clustering amplitudes
+$A_w(z)$ against JWST/JADES clustering measurements at $z=5.5$--$10.6$~\cite{Dalmasso2024}.
 \end{enumerate}
 
 The paper is organized as follows. Section~\ref{sec:model} specifies the
@@ -193,6 +201,14 @@ real-space quadrature over $x = kR \in [10^{-4}, 1000]$ with
 $R = [3 M_h h / (4\pi \rho_{m,0})]^{1/3}$ and $\rho_{m,0} = \Omega_{m,0}\rho_{\rm crit,0}$,
 combined with the exact flat-$\Lambda$CDM linear growth factor $D(z)$
 ($D(0)=1$). Peak height is defined as $\nu(M_h, z) = \delta_c / [\sigma_0(M_h) D(z)]$.
+Including a standard radiation component ($\Omega_{r,0} = 9.15\times 10^{-5}$)
+alters $D(z)$ by only $-0.34\%$ at $z=6.0$, $-0.57\%$ at $z=10.0$, and
+$-0.71\%$ at $z=12.5$, confirming that radiation growth corrections are
+negligible over our redshift range. At Lyman-$\alpha$ forest scales
+($k = 4\,h\,\mathrm{Mpc}^{-1}$), models along the $k_p=1.0\,h\,\mathrm{Mpc}^{-1}$
+ridge satisfy $P_{\rm BT}/P_{\rm PL} = 1.83, 2.10, 3.46,$ and $6.59$ for
+$m_s = 1.401, 1.500$ (\texttt{BT1}), $1.860,$ and $2.325$, respectively,
+while \texttt{BT10} ($k_p=10$) preserves $P/P_{\rm PL} = 1.000$ at $k=4\,h\,\mathrm{Mpc}^{-1}$.
 
 \subsection{\texorpdfstring{Joint $25+128+256\,h^{-1}\mathrm{Mpc}$}{Joint 25+128+256 Mpc/h} Cross-Box HMF Calibration}\label{subsec:hmf}
 
@@ -238,7 +254,7 @@ and leave-one-model-out (LOMO) generalization. Training on any two spectral
 models predicts the third held-out spectrum to $11.11\%$--$11.86\%$ RMS without
 model-specific recalibration, demonstrating near-universal transfer in $\nu$.
 
-\begin{table}[tbp]
+\begin{table}[!htbp]
 \centering
 \caption{Joint $25+128+256\,h^{-1}\mathrm{Mpc}$ \textsc{SOAP} $M_{200\mathrm{m}}$ HMF calibration ($224$ bins; $\nu_{\rm clip}=[1.3, 5.5]$) and leave-one-model-out (LOMO) cross-validation.}\label{tab:hmf_cal}
 {\scriptsize\setlength{\tabcolsep}{2.5pt}
@@ -307,21 +323,26 @@ $f_{\rm duty}\,(\mathrm{d}n/\mathrm{d}\ln M_h)\,|\mathrm{d}\bar{M}_{\rm UV}^{\rm
 
 \subsection{UV Luminosity Functions and Cosmic Variance Covariance}\label{subsec:datasets}
 
-We analyze three nested/extended UV LF compilations standardized to our
-\textit{Planck}~2018 flat $\Lambda$CDM cosmology (converting published luminosity
-distances and differential volumes $\mathrm{d}V/\mathrm{d}z\,\mathrm{d}\Omega$
-from original $(h=0.70, \Omega_m=0.30)$ tables):
+We analyze three nested/extended UV LF compilations. Following historical
+$z=6$--$10$ baselines~\cite{Hira24bluetilt,Parashari23JWSTPPS}, the first two
+retain published $(h=0.70, \Omega_m=0.30)$ tables where originally reported,
+while our extended dataset converts all luminosity distances and differential
+volumes $\mathrm{d}V/\mathrm{d}z\,\mathrm{d}\Omega$ uniformly to flat
+\textit{Planck}~2018:
 \begin{enumerate}
 \item \texttt{uvlf\_34} ($34$ bins, $z=6,7,8,9,10$; $M_{\rm UV}>-20$): the
 legacy compilation combining \textit{HST}~\cite{Bouwens2015,Bouwens2017} at
 $z=6$--$10$ with \textit{JWST} PRIMER at $z=9,10$~\cite{Donnan2024}, providing
-a direct reference against prior $z=6$--$10$ baselines.
+an apples-to-apples benchmark against prior $z=6$--$10$ studies.
 \item \texttt{uvlf\_42\_z125} ($42$ bins, $z=6$--$12.5$; $M_{\rm UV}>-20$): adds
-eight cosmology-matched faint-to-intermediate Donnan \textit{et al.}~\cite{Donnan2024}
-bins at $z=11$ and $z=12.5$ with asymmetric errors.
+eight \textit{Planck}~2018 faint-to-intermediate Donnan \textit{et al.}~\cite{Donnan2024}
+bins at $z=11$ and $z=12.5$ with asymmetric errors. Homogenizing all $z \le 10$
+bins in \texttt{uvlf\_34} and \texttt{uvlf\_42\_z125} to \textit{Planck}~2018
+shifts $\Delta\chi^2(1.0, 2.0) - \chi^2_{\rm PL}$ slightly from $33.41 \to 31.03$
+and $17.96 \to 15.46$, respectively, changing $m_{s}$ constraints by only $\sim 1.3\%$.
 \item \texttt{uvlf\_ext\_b21\_d24} ($48$ bins, $z=5.9$--$12.5$;
 $M_{\rm UV} \in [-21.29, -16.82]$): replaces the legacy \textit{HST} points with
-the updated Bouwens \textit{et al.}~\cite{Bouwens2021} determinations at
+cosmology-homogenized Bouwens \textit{et al.}~\cite{Bouwens2021} determinations at
 $z=5.9, 6.8, 7.9$ paired with Donnan \textit{et al.}~\cite{Donnan2024} Table~2
 over $z=9.0, 10.0, 11.0, 12.5$ ($\Delta M_{\rm UV}=0.50$), retaining exact
 asymmetric statistical uncertainties and field-area metadata ($369.2\,\mathrm{arcmin}^2$
@@ -354,14 +375,21 @@ high-redshift UV variability studies~\cite{Mason2023,Shen2023}; when redshift
 evolution $\gamma_z$ is enabled, $\gamma_z \in [-3.5, 3.5]$ carries a broad
 prior $\mathcal{N}(0.0, 1.5^2)$.
 
-We evaluate seven profile-likelihood grids across a $31\times 30$ lattice ($930$
+We evaluate eight profile-likelihood grids across a $31\times 30$ lattice ($930$
 models) spanning $\log_{10}k_p$ uniformly over $k_p \in [0.5, 30]\,h\,\mathrm{Mpc}^{-1}$
 and $m_s \in [0.5, 4.0]$ in steps of $0.125$ plus $m_s = n_s = 0.9649$. At every
-$(k_p, m_s)$ node, the astrophysical parameters are optimized via multi-start
-trust-region reflective minimization with neighbor-seed polishing. Upper $95\%$
-exclusion limits $m_{s,95}(k_p)$ are reported both relative to the global grid
-minimum ($\Delta\chi^2 = 5.991$ in 2D) and relative to the PL reference along
-constant-$k_p$ columns ($\Delta\chi^2 = 5.991$ in 2D and $3.841$ in 1D).
+$(k_p, m_s)$ node, the astrophysical parameters are optimized by minimizing the
+joint objective $\chi^2_{\rm tot} = \chi^2_{\rm data} + \chi^2_{\rm prior}$ via
+multi-start trust-region reflective minimization with neighbor-seed polishing.
+Upper $95\%$ exclusion limits $m_{s,95}(k_p)$ are reported both relative to the
+global grid minimum ($\Delta\chi^2 = 5.991$ in 2D) and relative to the PL
+reference along constant-$k_p$ columns ($\Delta\chi^2 = 5.991$ in 2D, and
+$\Delta\chi^2 = 3.841$ two-sided / $2.706$ one-sided in 1D). Under our fiducial
+\texttt{SMC} + \texttt{Block CV} + $\gamma_z$ setup, widening box bounds to
+$\alpha_\star \in [-0.4, 2.0]$, $\eta_\star \in [-5.0, 1.5]$, and
+$\log_{10}(M_{\rm turn}/M_\odot) \in [7.0, 12.0]$ produces $0$ boundary hits and
+identical $\chi^2$ values to machine tolerance, verifying that Park \textit{et al.}
+bounds do not truncate the fiducial fit.
 
 To capture parameter degeneracies and marginal posteriors, we run three full
 Bayesian MCMC analyses (\texttt{34pt\_v2}, \texttt{ext\_z6to125}, and \texttt{ext\_blockcv\_zevol}) over
@@ -372,11 +400,15 @@ bicubic Lagrange interpolation, verified against exact numerical HMFs to
 $2.84\times 10^{-14}$ on nodes and $\max|\Delta\chi^2| = 0.00829$ on off-grid
 points, with vectorized vs.\ scalar likelihood agreement better than
 $5.12\times 10^{-13}$. Each chain evolves two independent $32$-walker
-ensembles~\cite{ForemanMackey2013} (stretch and differential-evolution
-proposals after $1500$--$2000$ burn-in steps) until passing strict convergence
-gates across rank-normalized folded split-$\widehat{R}$~\cite{Vehtari2021}
-($\max\widehat{R} < 1.02$), Sokal effective sample size ($\min\mathrm{ESS} \ge 400$),
-and chain length relative to autocorrelation time ($N_{\rm steps}/\max\tau \ge 10$).
+ensembles~\cite{ForemanMackey2013} ($64$ walkers total with stretch and
+differential-evolution proposals after $1500$--$2000$ burn-in steps) until
+passing strict convergence gates across rank-normalized folded
+split-$\widehat{R}$~\cite{Vehtari2021} ($\max\widehat{R} < 1.02$), Sokal
+effective sample size ($\min\mathrm{ESS} \ge 400$), and chain length relative to
+autocorrelation time ($N_{\rm steps}/\max\tau \ge 10$). Posterior products are
+subsampled uniformly without replacement ($N_{\rm thin} = 140{,}000$) across all
+flattened steps and walkers, eliminating walker-stride aliasing and keeping the
+$24\times 24$ 2D histogram $L^1$ drift relative to full chains at $0.0276$--$0.0376$ ($< 0.05$).
 
 % ==============================================================================
 \section{High-Redshift UV Luminosity Function Constraints}\label{sec:uvlf_res}
@@ -401,57 +433,67 @@ closed island into a physically consistent open low-$m_s$/high-$k_p$ band.
 
 \subsection{Systematic Ablation Across Datasets, Dust, and Cosmic Variance}\label{subsec:ablation}
 
-Table~\ref{tab:grids} compares all seven profile-likelihood configurations. Two
-systematic patterns emerge clearly from extending the data to $z=12.5$ and
+Table~\ref{tab:grids} compares all eight profile-likelihood configurations. Across the fits we separate data residuals ($\chi^2_{\rm data}$) from Gaussian nuisance priors ($\chi^2_{\rm prior}$): in \texttt{d16soap\_34pt\_sigprior}, $\chi^2_{\rm PL} = 21.57$ splits into $\chi^2_{\rm data}=20.85$ and $\chi^2_{\rm prior}=0.73$, while in the extended Block CV + $\gamma_z$ grid (\texttt{d16soap\_ext\_b21\_d24\_blockcv\_zevol}), $\chi^2_{\rm PL} = 29.56 = 29.35 + 0.21$.
+Two systematic patterns emerge clearly from extending the data to $z=12.5$ and
 incorporating \textit{Bouwens+21}+\textit{Donnan+24}:
 
 \begin{table*}[!tbp]
 \centering
-\caption{Summary of the seven $31\times 30$ profile-likelihood grids under the joint $224$-bin \textsc{SOAP} $M_{200\mathrm{m}}$ HMF calibration (except the uncalibrated \texttt{d16\_34pt\_noscat} baseline). Bounds $m_{s,95}$ denote upper $95\%$ confidence limits ($\Delta\chi^2 = 5.991$) at $k_p = 1.0$ and $2.0\,h\,\mathrm{Mpc}^{-1}$ relative to the global minimum / PL reference.}\label{tab:grids}
-{\footnotesize\setlength{\tabcolsep}{3.5pt}
+\caption{Summary of the eight $31\times 30$ profile-likelihood grids under the joint $224$-bin \textsc{SOAP} $M_{200\mathrm{m}}$ HMF calibration (except the uncalibrated \texttt{d16\_34pt\_noscat} baseline). Bounds $m_{s,95}$ denote upper $95\%$ confidence limits ($\Delta\chi^2 = 5.991$ in 2D) at $k_p = 1.0$ and $2.0\,h\,\mathrm{Mpc}^{-1}$ relative to the global minimum / PL reference (1D vs.\ PL bounds at $\Delta\chi^2=3.841$ are slightly tighter, e.g., $1.409$ for \#3, $2.763$ for \#6, and $3.408$ [$3.240$ one-sided] for \#8 at $k_p=1$).}\label{tab:grids}
+{\footnotesize\setlength{\tabcolsep}{2.2pt}
 \begin{ruledtabular}
 \begin{tabular}{lccccccc}
 Configuration & $N_{\rm pts}$ & HMF / Dust / Cov & $\chi^2_{\rm PL}$ & $\chi^2_{\rm min}$ & $\Delta\chi^2_{\rm BT1}$ & $m_{s,95}(k_p=1)$ & $m_{s,95}(k_p=2)$ \\
  & & & & & (vs.\ PL) & (vs.\ min / PL) & (vs.\ min / PL) \\
 \midrule
-\texttt{d16\_34pt\_noscat} & 34 & D16 raw / none / stat & 28.72 & 20.93 & $-5.48$ & 1.635 / 1.831 & 2.212 / 2.453 \\
-\texttt{d16soap\_34pt\_noscat} & 34 & SOAP / none / stat & 24.71 & 21.29 & $+2.67$ & 1.496 / 1.584 & 2.137 / 2.293 \\
-\texttt{d16soap\_34pt\_sigprior} & 34 & SOAP / none / stat+$\sigma_{\rm UV}$ & 21.57 & 20.20 & $+6.99$ & 1.432 / 1.471 & 2.009 / 2.097 \\
-\texttt{d16soap\_42pt\_z125\_sigprior} & 42 & SOAP / none / asym+$\sigma_{\rm UV}$ & 47.51 & 41.36 & $-2.59$ & 1.581 / 1.750 & 2.263 / 2.501 \\
-\texttt{d16soap\_ext\_b21\_d24\_sigprior} & 48 & SOAP / SMC / asym+$\sigma_{\rm UV}$ & 72.74 & 60.92 & $-6.10$ & 1.534 / 2.088 & 2.709 / 3.116 \\
-\texttt{d16soap\_ext\_b21\_d24\_blockcv} & 48 & SOAP / SMC / BCV+$\sigma_{\rm UV}$ & 30.36 & 27.02 & $-2.83$ & 2.688 / 2.870 & 3.604 / 3.749 \\
-\texttt{d16soap\_ext\_zevol\_sigprior} & 48 & SOAP / SMC / asym+$\sigma_{\rm UV}$+$\gamma_z$ & 71.15 & 60.01 & $-6.22$ & 2.664 / $>4.0$ & 3.982 / $>4.0$ \\
+1. \texttt{d16\_34pt\_noscat} & 34 & D16 raw / none / stat & 28.72 & 20.93 & $-5.48$ & 1.635 / 1.831 & 2.212 / 2.453 \\
+2. \texttt{d16soap\_34pt\_noscat} & 34 & SOAP / none / stat & 24.71 & 21.29 & $+2.67$ & 1.496 / 1.584 & 2.137 / 2.293 \\
+3. \texttt{d16soap\_34pt\_sigprior} & 34 & SOAP / none / stat+$\sigma_{\rm UV}$ & 21.57 & 20.20 & $+6.99$ & 1.432 / 1.471 & 2.009 / 2.097 \\
+4. \texttt{d16soap\_42pt\_z125\_sigprior} & 42 & SOAP / none / asym+$\sigma_{\rm UV}$ & 47.51 & 41.36 & $-2.59$ & 1.581 / 1.750 & 2.263 / 2.501 \\
+5. \texttt{d16soap\_ext\_b21\_d24\_sigprior} & 48 & SOAP / SMC / asym+$\sigma_{\rm UV}$ & 72.74 & 60.92 & $-6.10$ & 1.534 / 2.088 & 2.709 / 3.116 \\
+6. \texttt{d16soap\_ext\_b21\_d24\_blockcv} & 48 & SOAP / SMC / BCV+$\sigma_{\rm UV}$ & 30.36 & 27.02 & $-2.83$ & 2.688 / 2.870 & 3.604 / 3.749 \\
+7. \texttt{d16soap\_ext\_zevol\_sigprior} & 48 & SOAP / SMC / asym+$\sigma_{\rm UV}$+$\gamma_z$ & 71.15 & 60.01 & $-6.22$ & 2.664 / $>4.0$ & 3.982 / $>4.0$ \\
+8. \texttt{d16soap\_ext\_b21\_d24\_blockcv\_zevol} & 48 & SOAP / SMC / BCV+$\sigma_{\rm UV}$+$\gamma_z$ & 29.56 & 26.95 & $-2.04$ & 3.339 / 3.631 & 3.936 / $>4.0$ \\
 \end{tabular}
 \end{ruledtabular}}
 \end{table*}
 
-\figwide{fig2_extended_lf_and_ablation.pdf}{Extended $z=5.9$--$12.5$ UV luminosity function fits and dust/modeling ablations. (a) Comparison against \texttt{uvlf\_ext\_b21\_d24} ($48$ bins, Bouwens \textit{et al.}~2021 + Donnan \textit{et al.}~2024) under \texttt{Block CV} + \texttt{SMC} dust ($\chi^2_{\rm PL}=30.36$, $\chi^2_{\rm BT1}=27.53$, and $(1,2.0)$ at $\chi^2=27.56$). (b) Step-by-step ablation of the profile $95\%$ exclusion limit $m_{s,95}(k_p)$ ($\Delta\chi^2=5.991$) across all seven configurations, demonstrating how Block CV and $\gamma_z$ relax $m_{s,95}(k_p=1)$ from $1.43$--$1.53$ to $2.66$--$2.69$. The bottom-right inset reports dust-mode sensitivity of $\Delta\chi^2_{\rm vs\,PL}$ at $(k_p=1, m_s=2.0)$: \texttt{Meurer} forces $\alpha_\star \to 1.00$ and rejects $(1,2.0)$ by $\Delta\chi^2=+16.31$ ($\chi^2=94.0$), whereas \texttt{None} ($\Delta\chi^2=-1.88$) and \texttt{SMC} ($\Delta\chi^2=+1.87$) absorb the excess.}{fig:ext_lf}
+\figwide{fig2_extended_lf_and_ablation.pdf}{Extended $z=5.9$--$12.5$ UV luminosity function fits and dust/modeling ablations. (a) Comparison against \texttt{uvlf\_ext\_b21\_d24} ($48$ bins, Bouwens \textit{et al.}~2021 + Donnan \textit{et al.}~2024) under \texttt{Block CV} + \texttt{SMC} dust ($\chi^2_{\rm PL}=30.36$, $\chi^2_{\rm BT1}=27.53$, and $(1,2.0)$ at $\chi^2=27.56$). (b) Step-by-step ablation of the profile $95\%$ exclusion limit $m_{s,95}(k_p)$ ($\Delta\chi^2=5.991$) across all eight configurations, demonstrating how Block CV and $\gamma_z$ relax $m_{s,95}(k_p=1)$ from $1.43$--$1.53$ to $2.66$--$3.63$ (and to $3.34$ vs.\ min / $3.63$ vs.\ PL in grid \#8). The middle-right inset reports dust-mode sensitivity of $\Delta\chi^2_{\rm vs\,PL}$ at $(k_p=1, m_s=2.0)$: without Block CV, \texttt{Meurer} forces $\alpha_\star \to 1.00$ and rejects $(1,2.0)$ by $\Delta\chi^2=+16.31$, whereas under \texttt{Block CV} + $\gamma_z$, \texttt{SMC} gives $-2.32$ and \texttt{Meurer} gives $-3.23$.}{fig:ext_lf}
 
 First, adding $z=11$--$12.5$ data without $\gamma_z$ or cosmic-variance
-correlations pulls the PL fit into statistical tension ($\chi^2_{\rm PL} = 72.74$
-for $48$ points in \texttt{ext\_b21\_d24\_sigprior}) because a fixed $z$-independent
-star-formation efficiency underpredicts bright $z \gtrsim 11$ galaxies~\cite{Donnan2024}
-unless compensated by either a large UV scatter ($\sigma_{\rm UV} = 1.05$) or a
-blue tilt (reducing $\chi^2$ to $60.92$ near $(5.0, 3.75)$). Second, adding
-realistic block cosmic variance (\texttt{ext\_b21\_d24\_blockcv}) lowers $\chi^2_{\rm PL}$
-to $30.36$ for $\sim 43$ degrees of freedom ($\chi^2_{\rm min}=27.02$) and
-relaxes the $k_p=1.0$ profile limit from $1.534$ (\texttt{sigprior}) to $2.688$.
-Allowing redshift evolution $\gamma_z$ yields essentially the same relaxation
-($m_{s,95}=2.664$ at $k_p=1.0$, best-fit PL $\gamma_z=0.39$).
+correlations pulls the PL fit into statistical tension ($\chi^2_{\rm PL} = 72.74$,
+$\chi^2_{\rm data} = 66.52$ for $48$ points in \texttt{ext\_b21\_d24\_sigprior},
+with $248/930$ grid nodes touching a Park \textit{et al.} box boundary) because a
+fixed $z$-independent star-formation efficiency underpredicts bright $z \gtrsim 11$
+galaxies~\cite{Donnan2024} unless compensated by a large UV scatter
+($\sigma_{\rm UV} = 1.05$) or a blue tilt (reducing $\chi^2$ to $60.92$ near
+$(5.0, 3.75)$). Second, adding realistic block cosmic variance
+(\texttt{ext\_b21\_d24\_blockcv}) lowers $\chi^2_{\rm PL}$ to $30.36$
+($\chi^2_{\rm data}=30.15$) for $\sim 43$ degrees of freedom
+($\chi^2_{\rm min}=27.02$) and relaxes the $k_p=1.0$ profile limit from $1.534$
+(\texttt{sigprior}) to $2.688$. Enabling both Block CV and $\gamma_z$ in matched
+grid \#8 (\texttt{ext\_b21\_d24\_blockcv\_zevol}) lowers $\chi^2_{\rm PL}$ slightly
+further to $29.56$ ($\chi^2_{\rm min}=26.95$ near $(2.24, 2.375)$) and yields
+$m_{s,95}(k_p=1.0) = 3.339$ (2D vs.\ min) or $3.631$ (2D vs.\ PL; $3.408$ 1D).
+Applying Block CV solely to the small-area $z \ge 9$ PRIMER bins (stat-only at
+$z \le 8$) already keeps $\chi^2(1.0, 2.0) - \chi^2_{\rm PL} = +1.33$ ($\chi^2 = 33.34$
+vs.\ $32.00$, $\mathrm{BT1}$ at $-0.08$), showing that high-$z$ survey variance
+alone largely removes the extreme small-scale tension.
 
-Figure~\ref{fig:ext_lf}(b) highlights a critical bright-end degeneracy with dust
-attenuation at $(k_p=1.0, m_s=2.0)$ on \texttt{uvlf\_ext\_b21\_d24}. Without
-dust (\texttt{none}), steepening $\alpha_\star$ from $0.07$ to $0.74$ with lower
-scatter ($\sigma_{\rm UV}=0.49$) gives $\Delta\chi^2_{\rm vs\,PL}=-1.88$. With
-our fiducial \texttt{smc} attenuation, $\alpha_\star$ hits the upper Park+2019 boundary
-($\alpha_\star=1.00$) with $\Delta\chi^2_{\rm vs\,PL}=+1.87$ ($\chi^2=74.61$).
-Under the steeper \texttt{meurer} dust law~\cite{Meurer1999}, $\alpha_\star$ saturates
-at $1.00$ and can no longer compensate the surplus of bright galaxies, raising
-total tension to $\Delta\chi^2_{\rm vs\,PL}=+16.31$ ($\chi^2=93.97$).
+Figure~\ref{fig:ext_lf}(b) also contrasts dust sensitivity with and without
+Block CV at $(k_p=1.0, m_s=2.0)$. Without Block CV or $\gamma_z$, \texttt{none}
+gives $\Delta\chi^2_{\rm vs\,PL}=-1.88$, \texttt{smc} hits $\alpha_\star=1.00$ with
+$\Delta\chi^2_{\rm vs\,PL}=+1.87$ ($\chi^2=74.61$), and the steeper \texttt{meurer}
+law~\cite{Meurer1999} saturates $\alpha_\star=1.00$ at $\Delta\chi^2_{\rm vs\,PL}=+16.31$
+($\chi^2=93.97$). Once Block CV + $\gamma_z$ are active, \texttt{smc} hits zero
+box boundaries ($\Delta\chi^2_{\rm vs\,PL}=-2.32$, invariant under wide parameter
+bounds) and \texttt{meurer} gives $\Delta\chi^2_{\rm vs\,PL}=-3.23$ (reaching
+$-3.33$ at $\alpha_\star = 1.059$ under wide bounds), confirming that physical
+bounds do not bias our fiducial conclusion.
 
 Across all calibrated configurations, updating from the legacy $25$-box HMF fit
-to the joint $224$-bin calibration improves the PL fit (lowering $\chi^2_{\rm PL}$
-by $0.66$ to $3.67$) because the unclipped high-$\nu$ tail raises massive halo
+to the joint $224$-bin calibration lowers $\chi^2_{\rm PL}$ by $0.66$ to $2.25$
+across matching ablations because the unclipped high-$\nu$ tail raises massive halo
 counts at high redshift; consequently, traditional $z=6$--$10$ constraints
 tighten ($m_{s,95}@k_p=1$: $1.514 \to 1.432$ in \texttt{34pt\_sigprior}), whereas the
 extended Block CV bound stays practically invariant ($2.700 \to 2.688$).
@@ -460,12 +502,12 @@ extended Block CV bound stays practically invariant ($2.700 \to 2.688$).
 
 Table~\ref{tab:mcmc} and Figure~\ref{fig:mcmc} present our three converged MCMC
 analyses (\texttt{34pt\_v2}, \texttt{ext\_z6to125}, and \texttt{ext\_blockcv\_zevol}). All chains exceed
-strict convergence thresholds with $\max\widehat{R} \le 1.0080$, $\min\mathrm{ESS}
-\ge 716$, and $N_{\rm steps}/\max\tau \ge 11.2$.
+strict convergence thresholds ($\max\widehat{R} \le 1.0080$, $\min\mathrm{ESS} \ge 716$,
+$N_{\rm steps}/\max\tau \ge 11.2$) and uniform thinning validation ($L^1 \le 0.0376$).
 
-\begin{table}[tbp]
+\begin{table}[!htbp]
 \centering
-\caption{Converged MCMC parameter medians ($16$th--$84$th percentiles), convergence diagnostics, and conditional $95\%$ credible upper limits $m_{s,95}(k_p)$ within $|\Delta\log_{10}k_p| \le 0.12$ for \texttt{34pt\_v2}, \texttt{ext\_z6to125} (\texttt{ext\_z6}), and \texttt{ext\_blockcv\_zevol} (\texttt{ext\_bcv}).}\label{tab:mcmc}
+\caption{Converged MCMC parameter medians ($16$th--$84$th percentiles), convergence diagnostics, and conditional $95\%$ credible upper limits $m_{s,95}(k_p)$ within $|\Delta\log_{10}k_p| \le 0.12$ for \texttt{34pt\_v2}, \texttt{ext\_z6to125} (\texttt{ext\_z6}), and \texttt{ext\_blockcv\_zevol} (\texttt{ext\_bcv}). For $k_p=1$, rows $m_{s,95}^+$ ($m_s \ge n_s$) and $m_{s,95}^{\rm narrow}$ ($|\Delta\log_{10}k_p|\le 0.05$) test prior/window sensitivity.}\label{tab:mcmc}
 {\scriptsize\setlength{\tabcolsep}{2.5pt}
 \begin{ruledtabular}
 \begin{tabular}{lccc}
@@ -481,32 +523,37 @@ $\gamma_z$ & --- (fixed $0$) & --- (fixed $0$) & $0.331^{+0.689}_{-0.762}$ \\
 \midrule
 $m_{s,95}(k_p=0.5)$ & 1.107 & 1.418 & 2.459 \\
 $m_{s,95}(k_p=1.0)$ & 1.401 & 1.860 & 2.325 \\
+$m_{s,95}^+ / m_{s,95}^{\rm narrow} (k_p=1)$ & 1.410 / 1.331 & 1.861 / 1.771 & 2.335 / 2.334 \\
 $m_{s,95}(k_p=2.0)$ & 1.881 & 2.615 & 2.687 \\
 $m_{s,95}(k_p=3.0)$ & 2.273 & 3.491 & 3.407 \\
 $m_{s,95}(k_p=5.0)$ & 3.172 & 3.914 & 3.552 \\
 \midrule
 Steps $\times$ Walkers & $4000\times 64$ & $12000\times 64$ & $8000\times 64$ \\
 $\max\widehat{R}$ / $\min\mathrm{ESS}$ & 1.0064 / 876 & 1.0034 / 862 & 1.0080 / 716 \\
-$N_{\rm steps}/\max\tau$ & 13.7 & 13.5 & 11.2 \\
+$N_{\rm steps}/\max\tau$ / $L^1$ & 13.7 / 0.028 & 13.5 / 0.029 & 11.2 / 0.038 \\
 \end{tabular}
 \end{ruledtabular}}
 \end{table}
 
-\figwide{fig3_mcmc_posteriors_and_corner.pdf}{Bayesian MCMC posteriors and parameter degeneracies. (a) Comparison of $68\%$ (solid) and $95\%$ (dashed) credible contours in $(k_p, m_s)$ across \texttt{34pt\_v2} (blue), \texttt{ext\_z6to125} (orange), and \texttt{ext\_blockcv\_zevol} (teal), alongside $95\%$ profile-likelihood boundaries (dotted). Accounting for block cosmic variance and $\gamma_z$ reopens the posterior along the $(k_p, m_s)$ degeneracy ridge while keeping $m_{s,95}(k_p=1.0) = 2.325$ invariant relative to the $25$-box calibration ($2.327$). (b) Marginalized triangle corner plot comparing \texttt{34pt\_v2} (blue) and \texttt{ext\_blockcv\_zevol} (teal), highlighting the degeneracy among $(k_p, m_s)$, $\eta_\star$, $\alpha_\star$, $M_{\rm turn}$, and $\sigma_{\rm UV}$ (with $\gamma_z = 0.33^{+0.69}_{-0.76}$ noted in the inset).}{fig:mcmc}
+\figwide{fig3_mcmc_posteriors_and_corner.pdf}{Bayesian MCMC posteriors and parameter degeneracies. (a) Comparison of $68\%$ (solid) and $95\%$ (dashed) credible contours in $(k_p, m_s)$ across \texttt{34pt\_v2} (blue), \texttt{ext\_z6to125} (orange), and \texttt{ext\_blockcv\_zevol} (teal), alongside $95\%$ profile-likelihood boundaries (dotted, configs \#3 and \#8). Accounting for block cosmic variance and $\gamma_z$ reopens the posterior along the $(k_p, m_s)$ degeneracy ridge with $m_{s,95}(k_p=1.0) = 2.325$. (b) Marginalized triangle corner plot comparing \texttt{34pt\_v2} (blue) and \texttt{ext\_blockcv\_zevol} (teal), highlighting the degeneracy among $(k_p, m_s)$, $\eta_\star$, $\alpha_\star$, $M_{\rm turn}$, and $\sigma_{\rm UV}$ (with $\gamma_z = 0.33^{+0.69}_{-0.76}$ noted in the inset).}{fig:mcmc}
 
 In \texttt{34pt\_v2}, the posterior avoids low-$k_p$/high-$m_s$ corners ($\log_{10}k_p =
-0.909^{+0.372}_{-0.394}$, $m_{s,95}=1.401$ at $k_p=1.0$, tightened from
-$1.448$ under the legacy $25$-box calibration). Without block cosmic variance or
-$\gamma_z$, \texttt{ext\_z6to125} shifts toward a broad intermediate-scale blue-tilt
-ridge ($\log_{10}k_p = 0.426^{+0.244}_{-0.276}$, $m_s = 2.264^{+1.022}_{-0.681}$,
-$\sigma_{\rm UV}=0.832$) with $M_{\rm turn}$ pushed up toward $10^{10.1}\,M_\odot$
-and $m_{s,95}(k_p=1.0)=1.860$ (down from $1.965$). Crucially, when Block CV and
-$\gamma_z$ are both enabled in our fiducial \texttt{ext\_blockcv\_zevol} chain, the
-statistical preference for a strong tilt disappears ($\gamma_z =
+0.909^{+0.372}_{-0.394}$, $m_{s,95}=1.401$ at $k_p=1.0$, changing by $\le 0.07$
+across $m_s \ge n_s$ and the narrow window $|\Delta\log_{10}k_p|\le 0.05$). Without
+block cosmic variance or $\gamma_z$, \texttt{ext\_z6to125} shifts toward a broad
+intermediate-scale blue-tilt ridge ($\log_{10}k_p = 0.426^{+0.244}_{-0.276}$, $m_s =
+2.264^{+1.022}_{-0.681}$, $\sigma_{\rm UV}=0.832$) with $M_{\rm turn}$ pushed up
+toward $10^{10.1}\,M_\odot$ and $m_{s,95}(k_p=1.0)=1.860$. Crucially, when Block CV
+and $\gamma_z$ are both enabled in our fiducial \texttt{ext\_blockcv\_zevol} chain,
+the statistical preference for a strong tilt disappears ($\gamma_z =
 0.331^{+0.689}_{-0.762}$, $\sigma_{\rm UV}=0.606^{+0.203}_{-0.211}$, consistent
 with our prior), reopening the high-$k_p$ regime and anchoring the conditional
-$95\%$ limit at $m_{s,95}(k_p=1.0)=2.325$ ($2.687$ at $k_p=2.0$), demonstrating
-nearly complete invariance against the legacy $25$-box run ($2.327$ at $k_p=1.0$).
+$95\%$ limit at $m_{s,95}(k_p=1.0)=2.325$ ($2.687$ at $k_p=2.0$; $2.335$ under
+$m_s \ge n_s$, and $2.334$ in the narrow window). Note also that because the MCMC
+posterior integrates over the extended $\eta_\star, M_{\rm turn}, \gamma_z$
+parameter volume where high-$k_p$ power-law solutions carry large prior measure
+("Occam volume"), Bayesian conditional $95\%$ limits are naturally tighter than
+profile-likelihood boundaries ($3.631$ vs.\ PL or $3.339$ vs.\ min in Table~\ref{tab:grids}).
 
 % ==============================================================================
 \section{Galaxy Clustering Bridge and Cross-Box Bias Validation}\label{sec:clustering}
@@ -517,53 +564,66 @@ $b(z)$ and angular correlation amplitude $A_w(z)$ across the six redshift bins
 ($z_{\rm mean}=5.5$--$10.6$, $M_{\rm UV,lim} = -15.5$ to $-17.3$) of the
 JWST/JADES survey measured by Dalmasso \textit{et al.}~\cite{Dalmasso2024}.
 For each bin, we compute the Tinker \textit{et al.}~\cite{Tinker2010}
-($M_{200\mathrm{m}}$) effective galaxy bias $b_{\rm T10}$, compare against
-Sheth--Tormen~\cite{ShethTormen1999} $b_{\rm ST99}$, convert observed biases
-from \textit{Planck}~2013 ($\sigma_8=0.828$) to our \textit{Planck}~2018
-($\sigma_8=0.8111$) convention via $b_{\rm pred,eff} = b_{\rm T10}\,(\sigma_8^{\rm eff}/0.8111)$,
-and evaluate $A_w = w(\theta)\theta^{0.6}$ through full Limber integration over
-$\theta \in [30'', 150'']$ using the model $P_{\rm BT}(k)$ and JADES $N(z)$ window.
+($M_{200\mathrm{m}}$) effective galaxy bias $b_{\rm T10}$ directly on the
+fixed-$A_s$ \textit{Planck}~2018 linear clustering scale (since $P_{\rm BT}(k \le k_p)
+\equiv P_{\rm PL}(k)$ for $k_p \ge 0.5\,h\,\mathrm{Mpc}^{-1}$), compare against
+Sheth--Tormen~\cite{ShethTormen1999} $b_{\rm ST99}$, convert observed JADES
+biases from \textit{Planck}~2013 ($\sigma_8=0.828$) to our \textit{Planck}~2018
+($\sigma_{8,{\rm PL}}=0.8111$) baseline ($b_{\rm obs,P18} = b_{\rm obs}\,[0.828/0.8111]$),
+and evaluate $A_w = \theta^{0.6}w(\theta)$ through full Limber integration over
+$\theta \in [30'', 150'']$ using the model $P_{\rm BT}(k)$ and a model-consistent
+completeness-weighted source distribution $N(z) \propto n_{\rm gal}(< M_{\rm UV,lim}, z)\,
+\mathrm{d}V/\mathrm{d}z$ across each bin width. Across $45$ large-scale \texttt{PL}
+\textsc{SOAP} bias measurements ($z \ge 1.9, N_{\rm halos} \ge 20$),
+$b_{\rm SOAP}/b_{\rm T10}$ shows a median ratio of $0.934$ ($16$th--$84$th
+percentile $[0.886, 0.967]$, minimum $0.779$ at $\nu = 4.26, z = 8.52$),
+confirming that \texttt{Tinker+2010} tracks direct \textsc{SOAP} linear bias within
+$\sim 7\%$ median accuracy.
 
-\figwide{fig4_clustering_and_25box_jackknife.pdf}{Galaxy clustering bridge and multi-scale $N$-body bias tests. (a) Top left: effective galaxy bias $b(z)$ compared with Dalmasso \textit{et al.}~(2024)~\cite{Dalmasso2024} JADES measurements (rescaled to $\sigma_{8,{\rm PL}}=0.8111$); benchmark UV LF fits yield $\chi^2_b = 7.09$ (\texttt{PL}), $2.57$ (\texttt{BT1}), $6.04$ (\texttt{BT1\_ms2}), and $6.75$ (\texttt{BT10}), while the \texttt{ext\_blockcv\_zevol} posterior predicts $b = 9.55^{+0.85}_{-1.96}$ at $z=10.6$ versus $9.80\pm 1.74$ observed. Bottom left: full Limber angular clustering amplitude $A_w(z)$ ($\theta = 30''$--$150''$) alongside the $256\,h^{-1}\mathrm{Mpc}$ \textsc{SOAP} linear-scale vs.\ matched-window bias contrast ($b_{\rm BT1}/b_{\rm PL}=1.003$, $0.26\sigma$; $b_{\rm BT10}/b_{\rm PL}=1.000$, $0.16\sigma$). Right panels (b1)--(b3): $25\,h^{-1}\mathrm{Mpc}$ jackknife bias differences $\Delta b = b_{\rm BT} - b_{\rm PL}$ at $z=2.03$, $3.44$, and $6.00$, showing that small-box nonlinear bias suppression disappears on the linear scales ($k=0.03$--$0.15\,h\,\mathrm{Mpc}^{-1}$) probed by large boxes and Limber integration.}{fig:clustering}
+\figwide{fig4_clustering_and_25box_jackknife.pdf}{Galaxy clustering bridge and multi-scale $N$-body bias tests. (a) Top left: effective galaxy bias $b(z)$ compared with Dalmasso \textit{et al.}~(2024)~\cite{Dalmasso2024} JADES measurements (rescaled to $\sigma_{8,{\rm PL}}=0.8111$); benchmark UV LF fits yield $\chi^2_b = 7.09$ (\texttt{PL}), $2.57$ (\texttt{BT1}), $6.05$ (\texttt{BT1\_ms2}), and $6.75$ (\texttt{BT10}), while the \texttt{ext\_blockcv\_zevol} posterior predicts $b = 9.51^{+0.84}_{-2.17}$ at $z=10.6$ versus $9.80\pm 1.74$ observed. Bottom left: full Limber angular clustering amplitude $A_w(z) = \theta^{0.6} w(\theta)$ ($\theta = 30''$--$150''$) using model-consistent $N(z) \propto n_{\rm gal}\,\mathrm{d}V/\mathrm{d}z$, alongside the $256\,h^{-1}\mathrm{Mpc}$ \textsc{SOAP} double ratio ($b_{\rm BT1}/b_{\rm PL} = 1.003$, $0.26\sigma$; $b_{\rm BT10}/b_{\rm PL} = 1.000$, $0.16\sigma$). Right panels (b1)--(b3): $25\,h^{-1}\mathrm{Mpc}$ jackknife bias differences $\Delta b_{\rm BT1-BT10} = b_{\rm BT1} - b_{\rm BT10}$ at $z=2.03$, $3.44$, and $6.00$, showing that small-box nonlinear bias suppression disappears on the linear scales ($k=0.03$--$0.15\,h\,\mathrm{Mpc}^{-1}$) probed by large boxes and Limber integration.}{fig:clustering}
 
 As shown in Figure~\ref{fig:clustering} (left panels), benchmark fits to
-\texttt{uvlf\_ext\_b21\_d24} yield $\chi^2_b = 7.09$ for \texttt{PL} (increasing from
-$5.49$ in the legacy 25-box fit due to higher \textsc{SOAP}-calibrated HMFs),
-improving to $\chi^2_b = 2.57$ for \texttt{BT1} ($k_p=1, m_s=1.5$), $6.04$ for
-\texttt{BT1\_ms2} ($1, 2.0$), and $6.75$ for \texttt{BT10} ($10, 1.5$) across the six bins.
-For the full MCMC posteriors at $z=10.6$:
+\texttt{uvlf\_ext\_b21\_d24} yield $\chi^2_b = 7.09$ for \texttt{PL} ($b=9.16$,
+$A_w=2.55$ at $z=10.6$), improving to $\chi^2_b = 2.57$ for \texttt{BT1} ($k_p=1,
+m_s=1.5$), $6.05$ for \texttt{BT1\_ms2} ($1, 2.0$), and $6.75$ for \texttt{BT10}
+($10, 1.5$) across the six bins. For the full MCMC posteriors at $z=10.6$:
 \begin{itemize}
 \item \texttt{ext\_z6to125} ($\gamma_z=0$) compensates high-$z$ UV LFs by
-shifting $M_{\rm turn}$ higher and predicting a somewhat flatter high-$z$ bias
-$b = 7.65^{+0.69}_{-0.52}$ and $A_w = 1.74^{+0.33}_{-0.22}$ (mean host halo mass
-$\log_{10}(M_h/M_\odot) = 10.40^{+0.19}_{-0.25}$).
-\item \texttt{ext\_blockcv\_zevol} tracks the steep observed rise across all six
-bins, predicting $b = 9.55^{+0.85}_{-1.96}$ and $A_w = 2.71^{+0.49}_{-1.01}$ at
-$z=10.6$ ($\log_{10}M_h = 10.29^{+0.56}_{-0.14}$), matching JADES observations
-($b_{\rm obs,P18} = 9.80 \pm 1.74$, $A_{w,{\rm obs}} = 2.50 \pm 1.10$) closely.
+shifting $M_{\rm turn}$ higher and predicting a flatter high-$z$ bias
+$b = 7.61^{+0.57}_{-0.54}$ and $A_w = 1.75^{+0.27}_{-0.23}$ (mean host halo mass
+$\log_{10}(M_h/M_\odot) = 10.39^{+0.16}_{-0.20}$; six-bin median $\chi^2_b = 3.37$).
+\item \texttt{34pt\_v2} and \texttt{ext\_blockcv\_zevol} track the steep observed
+rise up to $z=10.6$: \texttt{ext\_blockcv\_zevol} predicts $b = 9.51^{+0.84}_{-2.17}$
+and $A_w = 2.75^{+0.51}_{-1.14}$ at $z=10.6$ ($\log_{10}M_h = 10.32^{+0.48}_{-0.16}$;
+six-bin median $\chi^2_b = 8.63$, comparable to \texttt{34pt\_v2} at $\chi^2_b=8.21$),
+matching JADES ($b_{\rm obs,P18} = 9.80 \pm 1.74$, $A_{w,{\rm obs}} = 2.50 \pm 1.10$)
+closely within $1\sigma$.
 \end{itemize}
 Notice that for \texttt{BT1}, fixing $A_s$ keeps $P(k \le 1\,h\,\mathrm{Mpc}^{-1}) =
-P_{\rm PL}(k)$ unaltered on Limber angular scales, so the reduction in
-$b_{\rm pred,eff}$ relative to PL originates physically from higher small-scale
-halo abundance pushing UV-selected galaxies into slightly lower-mass halos
-($\Delta\log_{10}M_h \sim 0.1$--$0.2\,$dex) rather than suppressing large-scale
-matter power.
+P_{\rm PL}(k)$ unaltered on Limber angular scales. The reduction in
+$b_{\rm T10}$ relative to PL ($9.16 \to 7.84$ at $z=10.6$) arises physically
+because the boosted small-scale HMF forces the UV LF fit to populate higher-mass
+host halos ($\log_{10}M_h$ increases from $10.00$ in \texttt{PL} to $10.56$ in
+\texttt{BT1} and $10.91$ in $(1,2.0)$ at $z=10.6$), yet $\sigma_0(M_h)$ increases
+even faster at that scale in a blue-tilted spectrum, lowering peak height $\nu(M_h,z)$
+and $b(\nu)$ to better match the $z=5.5$--$8.5$ JADES points ($\chi^2_b=2.57$).
 
 Finally, Figure~\ref{fig:clustering} (panels b1--b3) and direct $256\,h^{-1}\mathrm{Mpc}$
 \textsc{SOAP} measurements resolve an apparent discrepancy seen in small
 ($25\,h^{-1}\mathrm{Mpc}$) simulation boxes. On small boxes ($z=2.03$ and
-$3.44$), jackknife differences show statistically significant negative bias
-shifts $b_{\rm BT} - b_{\rm PL} < 0$ ($1.6$--$8.6\sigma$) inside the
-nonlinear/intermediate wavenumber window accessible to a $25\,h^{-1}\mathrm{Mpc}$
-volume (though turning positive at high peak height in $z=6.00$). Measuring the
-ratio of linear-scale halo bias ($k = 0.03$--$0.15\,h\,\mathrm{Mpc}^{-1}$) to
-matched-window bias ($k = 0.25$--$0.60\,h\,\mathrm{Mpc}^{-1}$) directly in the
-$256\,h^{-1}\mathrm{Mpc}$ simulation across $72$ model-redshift-mass pairs
-($z=0$--$6.9$) establishes strict linear-scale contrast invariance: median
-$(b_{\rm BT}/b_{\rm PL})_{\rm lin} / (b_{\rm BT}/b_{\rm PL})_{\rm matched} = 1.003$
-($0.26\sigma$ median deviation) for \texttt{BT1/PL} and $1.000$ ($0.16\sigma$) for
-\texttt{BT10/PL}~\cite{Planck2018}. This validates our use of standard linear Tinker \textit{et al.}~\cite{Tinker2010}
-bias on large angular clustering scales.
+$3.44$), jackknife differences spanning nonlinear/intermediate wavenumbers yield
+strictly negative shifts $\Delta b_{\rm BT1-BT10} = b_{\rm BT1} - b_{\rm BT10} < 0$
+in $5/5$ bins at $z=2.03$ ($\mathrm{SNR} = 1.58$--$2.23$) and $9/10$ bins at
+$z=3.44$ ($\mathrm{SNR}$ up to $8.55$), whereas at $z=6.00$ $0/6$ bins are strictly
+negative ($1\sigma$ envelopes cross zero). Measuring the double ratio of
+linear-scale halo bias ($k = 0.03$--$0.15\,h\,\mathrm{Mpc}^{-1}$) to matched-window
+bias ($k = 0.25$--$0.60\,h\,\mathrm{Mpc}^{-1}$) directly in the
+$256\,h^{-1}\mathrm{Mpc}$ simulation across $36$ redshift-mass pairs per BT model
+($72$ entries total over $z=0$--$6.9$) establishes strict linear-scale contrast
+invariance: median $(b_{\rm BT}/b_{\rm PL})_{\rm lin} / (b_{\rm BT}/b_{\rm PL})_{\rm matched}
+= 1.003$ ($0.26\sigma$ median deviation) for \texttt{BT1/PL} and $1.000$ ($0.16\sigma$)
+for \texttt{BT10/PL}~\cite{Planck2018}. This validates our use of standard linear
+Tinker \textit{et al.}~\cite{Tinker2010} bias on large angular clustering scales.
 
 % ==============================================================================
 \section{Discussion and Conclusions}\label{sec:conc}
@@ -590,23 +650,29 @@ at $k_p=1.0\,h\,\mathrm{Mpc}^{-1}$ to $m_{s,95} = 1.401$ ($1.881$ at $k_p=2.0$).
 $m_{s,95}(k_p=1.0)=1.860$ when $\gamma_z=0$ and cosmic variance are omitted,
 whereas incorporating block cosmic variance and $\gamma_z$ evolution (\texttt{ext\_blockcv\_zevol})
 recovers a conservative, physically stable bound $m_{s,95}(k_p=1.0)=2.325$
-($2.687$ at $k_p=2.0$)—varying by only $0.002$ relative to the $25$-box
-calibration. Tighter exclusion curves remain sensitive to dust-attenuation
-prescriptions (\texttt{Meurer} vs.\ \texttt{SMC}) through the upper saturation limit on $\alpha_\star$.
+($2.687$ at $k_p=2.0$; profile $95\%$ $3.339$ vs.\ min / $3.631$ vs.\ PL). Results
+are verified invariant under wide astrophysical priors, radiation growth ($<0.71\%$),
+and legacy cosmology homogenization ($\sim 1.3\%$).
 \item \textbf{Clustering Consistency and Linear Contrast Invariance:} The
 fiducial \texttt{ext\_blockcv\_zevol} posterior naturally matches Dalmasso \textit{et al.}~(2024)
-clustering up to $z=10.6$ ($b = 9.55^{+0.85}_{-1.96}$, $A_w = 2.71^{+0.49}_{-1.01}$),
+clustering up to $z=10.6$ ($b = 9.51^{+0.84}_{-2.17}$, $A_w = 2.75^{+0.51}_{-1.14}$),
 and $256\,h^{-1}\mathrm{Mpc}$ simulations verify that BT-to-PL bias contrast
 is invariant from matched small-box scales out to linear clustering scales
 within $\le 0.26\sigma$.
 \end{enumerate}
 
 Compared with fixed-$\sigma_8$ joint reionization inferences that marginalize
-over $8$-parameter \textsc{21cmFAST} astrophysical boxes—where strong UV scatter
-is absent and fixing $\sigma_8$ suppresses large-scale power for low $k_p$—this
+over $8$-parameter \textsc{21cmFAST} astrophysical boxes (where strong UV scatter
+is absent and fixing $\sigma_8$ suppresses large-scale power for low $k_p$), this
 fixed-$A_s$ analysis cleanly isolates the primordial small-scale enhancement and
 bridges high-$z$ JWST observations directly to cosmological $N$-body simulations
 with zero remaining large-box calibration gaps.
+
+\section*{Data and Code Availability}
+
+All analysis scripts, profile-likelihood grids, converged uniformly thinned MCMC
+summaries, sensitivity checks, and figure-rendering code supporting this study are
+publicly archived at \url{https://github.com/HainaHuang729/uvlf-clustering-bt}.
 
 \begin{acknowledgments}
 The author acknowledges support from the high-performance computing resources
@@ -624,6 +690,30 @@ analyzed with \textsc{HBT-HERONS}~\cite{ForouharMoreno2025HBT} and
 
 \section{\texorpdfstring{Cross-Box $128/256\,h^{-1}\mathrm{Mpc}$}{Cross-Box 128/256 Mpc/h} Calibration Closure}\label{app:crossbox}
 
+Table~\ref{tab:sim_suite} summarizes the $N$-body simulation runs underlying our
+joint \textsc{SOAP} $M_{200\mathrm{m}}$ closure. All boxes evolve $1024^3$ dark
+matter particles with \textsc{SWIFT}~\cite{Schaller2024SWIFT} from $z_{\rm ini}=200$
+under matching \textit{Planck}~2018 parameters and are processed uniformly with
+\textsc{HBT-HERONS}~\cite{ForouharMoreno2025HBT} and \textsc{SOAP}~\cite{McGibbon2025SOAP}
+($N_{\rm halos} \ge 20$ for HMF calibration; $N_p \ge 100$ per halo and $\ge 200$
+halos per $0.30$-dex bin for bias estimation).
+
+\begin{table}[!htbp]
+\centering
+\caption{\textsc{SWIFT} + \textsc{SOAP} $M_{200\mathrm{m}}$ simulation suite contributing to the joint $224$-bin HMF calibration and linear-scale halo bias tests.}\label{tab:sim_suite}
+{\scriptsize\setlength{\tabcolsep}{1.5pt}
+\begin{ruledtabular}
+\begin{tabular}{lccccc}
+$L_{\rm box}$ & $N_p$ & $m_{\rm DM}$ & Models & Calib.\ $z$ & Bins \\
+$[h^{-1}\mathrm{Mpc}]$ & & $[h^{-1}M_\odot]$ & & (Bias $z$) & ($N \ge 20$) \\
+\midrule
+$25$ & $1024^3$ & $1.27\times 10^6$ & \texttt{PL,BT1,BT10} & $5.5$--$10.5$ ($0$--$6.9$) & $114$ \\
+$128$ & $1024^3$ & $1.71\times 10^8$ & \texttt{PL} & $2.0$--$11.7$ ($0$--$8.5$) & $38$ \\
+$256$ & $1024^3$ & $1.37\times 10^9$ & \texttt{PL,BT1,BT10} & $2.0$--$8.5$ ($0$--$6.9$) & $72$ \\
+\end{tabular}
+\end{ruledtabular}}
+\end{table}
+
 \figblock{figA1_crossbox_hmf_bias_closure.pdf}{Cross-box $25+128+256\,h^{-1}\mathrm{Mpc}$ \textsc{SOAP} $M_{200\mathrm{m}}$ verification ($39$ measurement sets across \texttt{PL}, \texttt{BT1}, and \texttt{BT10}). Top left: stitched HMFs across $L=25, 128,$ and $256\,h^{-1}\mathrm{Mpc}$ at $z=3.44$ and $6.15$. Top right: extrapolation of the frozen $25$-box calibration ($\nu_{\rm clip}=3.8$) to the $110$ big-box high-$\nu$ bins ($N \ge 20$), motivating our joint $224$-bin fit over $\nu_{\rm clip}=[1.3, 5.5]$. Bottom left: cross-box PL halo bias on large scales ($k=0.03$--$0.15\,h\,\mathrm{Mpc}^{-1}$) vs.\ matched small-box windows ($k=0.25$--$0.60\,h\,\mathrm{Mpc}^{-1}$). Bottom right: $256\,h^{-1}\mathrm{Mpc}$ model bias contrast $b_{\rm BT}/b_{\rm PL}$ ($z=0$--$6.9$), confirming $1{:}1$ preservation onto linear scales ($0.26\sigma$ for \texttt{BT1/PL}, $0.16\sigma$ for \texttt{BT10/PL}).}{fig:crossbox}
 
 Figure~\ref{fig:crossbox} documents the $39$-measurement cross-box simulation
@@ -636,7 +726,7 @@ median $0.952$ ($128/25$: $0.983$, $256/128$: $0.992$, $12.8\%$ RMS within
 cosmic variance and Poisson scatter). However, evaluating the older $25$-box
 fit ($\nu_{\rm clip} \le 3.8$) on the $110$ high-redshift big-box bins ($N \ge 20$,
 $\log_{10}M_h = 10.5$--$13.8$, $\nu = 1.28$--$5.30$) leaves a $40.8\%$
-RMS residual ($58.0\%$ for $\nu > 3.8$, median ratio $1.48$) because clipping at
+RMS residual ($58.0\%$ across $39$ bins with $\nu > 3.8$, median ratio $1.48$) because clipping at
 $\nu=3.8$ suppresses the logarithmic correction at high peak heights. Unclipping
 and refitting jointly across all $224$ bins over $\nu_{\rm clip}=[1.3, 5.5]$
 resolves this high-$\nu$ offset to $12.02\%$ RMS on the big boxes ($10.56\%$

@@ -732,12 +732,11 @@ def predict_threshold_clustering_dalmasso24(
         z_mean = bin_info["z_mean"]
         muv_lim = bin_info["Muv_lim"]
 
-        zs_int = np.linspace(z_lo, z_hi, 7)
-        Nz = np.ones_like(zs_int) / (z_hi - z_lo)
+        zs_int = np.linspace(z_lo, z_hi, 15)
         chis = np.array([ds_mod._comoving_distance_mpc(zv, H, OM0) * H for zv in zs_int])
         Hz_c = np.array([100.0 * np.sqrt(OM0 * (1.0 + zv) ** 3 + OL0) / C_KM_S for zv in zs_int])
 
-        b_t10_z, b_st_z, logm_z, D_z = [], [], [], []
+        b_t10_z, b_st_z, logm_z, D_z, n_gal_z = [], [], [], [], []
         for zv in zs_int:
             Dz = v1.growth_factor(float(zv), om0=OM0)
             D_z.append(Dz)
@@ -752,6 +751,7 @@ def predict_threshold_clustering_dalmasso24(
                 p_det = ndtr((muv_lim - mean_muv) / sigma_uv)
             w = p_det * dn * duty
             denom = float(np.trapezoid(w, LN_M_GRID))
+            n_gal_z.append(max(denom, 0.0))
             if denom <= 0.0:
                 b_t10_z.append(np.nan)
                 b_st_z.append(np.nan)
@@ -764,6 +764,11 @@ def predict_threshold_clustering_dalmasso24(
                 b_t10_z.append(bt10)
                 b_st_z.append(bst)
                 logm_z.append(lm)
+
+        # Model-consistent N(z) proportional to n_gal(<M_UV,lim, z) * dV/dz
+        raw_Nz = np.asarray(n_gal_z, dtype=float) * (chis ** 2) / Hz_c
+        nz_norm = float(np.trapezoid(raw_Nz, zs_int))
+        Nz = (raw_Nz / nz_norm) if nz_norm > 0.0 else (np.ones_like(zs_int) / (z_hi - z_lo))
 
         b_t10_arr = np.asarray(b_t10_z, dtype=float)
         b_st_arr = np.asarray(b_st_z, dtype=float)
@@ -791,12 +796,11 @@ def predict_threshold_clustering_dalmasso24(
             w_th = float(np.trapezoid((Nz ** 2) * Hz_c * (b_t10_arr ** 2) * (D_arr ** 2) * wp_z, zs_int))
             Aw_per_th.append(w_th * (th_arcsec ** 0.6))
 
-        # Cosmology-corrected Dalmasso observed bias (Planck13 0.828 -> Planck18 0.8111)
-        b_obs_p18 = bin_info["b_obs"] * (0.828 / SIGMA8_PL) * (SIGMA8_PL / sig8_eff)
-        b_err_p18 = bin_info["b_err"] * (0.828 / SIGMA8_PL) * (SIGMA8_PL / sig8_eff)
-        # Also convert b_T10_eff_obs scaled so b_obs directly compares in sig8_PL convention:
-        # sigma_8,g / sigma_8,PL(z) = b_T10 * (sig8_eff / SIGMA8_PL)
-        b_pred_sig8pl_units = bt10_mean * (sig8_eff / SIGMA8_PL)
+        # Rescale observed Dalmasso+24 bias from Planck 2013 (0.828) to Planck 2018 (0.8111).
+        # Under fixed A_s, P_BT(k < k_p) = P_PL(k), so large-scale linear bias equals b_T10 without sigma8_eff scaling.
+        b_obs_p18 = bin_info["b_obs"] * (0.828 / SIGMA8_PL)
+        b_err_p18 = bin_info["b_err"] * (0.828 / SIGMA8_PL)
+        b_pred_sig8pl_units = bt10_mean
 
         out_rows.append(
             {
@@ -804,11 +808,11 @@ def predict_threshold_clustering_dalmasso24(
                 "Muv_lim": muv_lim,
                 "b_obs_raw": bin_info["b_obs"],
                 "b_err_raw": bin_info["b_err"],
-                "b_obs_p18": bin_info["b_obs"] * (0.828 / SIGMA8_PL),
-                "b_err_p18": bin_info["b_err"] * (0.828 / SIGMA8_PL),
+                "b_obs_p18": b_obs_p18,
+                "b_err_p18": b_err_p18,
                 "b_pred_T10_raw": bt10_mean,
                 "b_pred_T10_sig8pl": b_pred_sig8pl_units,
-                "b_pred_ST99_sig8pl": bst_mean * (sig8_eff / SIGMA8_PL),
+                "b_pred_ST99_sig8pl": bst_mean,
                 "logMh_pred": logm_mean,
                 "logMh_obs": bin_info["logMh_obs"],
                 "Aw_obs": bin_info["Aw"],

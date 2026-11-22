@@ -7,15 +7,21 @@ This repository contains the standalone Track D manuscript, all 5 publication PD
 
 ## Repository Layout
 
-- `paper/`: Compiled 10-page REVTeX4-2 (`aps,prd`) draft (`uvlf_clustering_bt.tex`, `uvlf_clustering_bt.bib`, `uvlf_clustering_bt.bbl`, `uvlf_clustering_bt.pdf`) and `paper/figures/` (`fig1_hmf_calibration_and_island_fix.pdf`–`fig4_clustering_and_25box_jackknife.pdf`, `figA1_crossbox_hmf_bias_closure.pdf`).
-- `scripts/`: Core pipeline (`datasets.py`, `physics_v2.py`, `run_grids_and_mcmc.py`, `refine_ext_mcmc.py`, `plot_and_build_html.py`).
-- `results/`: Joint `25+128+256 h^-1 Mpc` 224-bin HMF calibration (`hmf_calibration_summary.json`, `crossbox_closure_summary.json`, `recal_impact_summary.json`), 7-config profile-likelihood summaries (`summary_grids.json`, `exclusion_curves_v2.csv`), 3 converged MCMC chain summaries (`mcmc_summary.json`), Dalmasso et al. (2024) clustering predictions (`clustering_predictions.{json,csv}`), survey block cosmic-variance template (`cv_template_summary.json`), and 25-box bias jackknife checks (`bias_25box_jackknife_summary.json`).
+- `paper/`: Compiled 11-page REVTeX4-2 (`aps,prd`) manuscript (`uvlf_clustering_bt.tex`, `uvlf_clustering_bt.bib`, `uvlf_clustering_bt.bbl`, `uvlf_clustering_bt.pdf`) and native-width `paper/figures/` (`fig1_hmf_calibration_and_island_fix.pdf`–`fig4_clustering_and_25box_jackknife.pdf` at `168 mm`, `figA1_crossbox_hmf_bias_closure.pdf` at `158 mm`).
+- `scripts/`: Core pipeline (`datasets.py`, `physics_v2.py`, `run_grids_and_mcmc.py`, `refine_ext_mcmc.py`, `run_referee_checks.py`, `plot_and_build_html.py`, `draw_prd_figures.py`).
+- `results/`: Joint `25+128+256 h^-1 Mpc` 224-bin HMF calibration (`hmf_calibration_summary.json`, `crossbox_closure_summary.json`, `recal_impact_summary.json`), 8-config profile-likelihood summaries (`summary_grids.json`, `exclusion_curves_v2.csv`, `grid_d16soap_ext_b21_d24_blockcv_zevol.csv`), 3 converged uniform-thinned MCMC chain summaries (`mcmc_summary.json`), Dalmasso et al. (2024) clustering predictions (`clustering_predictions.{json,csv}`), referee sensitivity & robustness suite (`referee_checks_20261122.json`), survey block cosmic-variance template (`cv_template_summary.json`), and 25-box bias jackknife checks (`bias_25box_jackknife_summary.json`).
+- `review/`: Blind 3-referee mock peer-review & forensic audit archive (`mock_peer_review_20261122.md`).
 
 ## Key Quantitative Highlights
 
 - **Joint 224-bin `D16 -> SOAP M200m` HMF calibration** ($\nu_{\rm clip}=[1.3, 5.5]$ across $25, 128, 256\,h^{-1}\mathrm{Mpc}$): global RMS $45.69\% \to 10.56\%$ ($8.93\%$ on 25-box, $12.02\%$ on 128/256-box; $11.11\%$--$11.86\%$ LOMO held-out RMS across PL, BT1, BT10).
-- **Converged MCMC bounds** ($\widehat{R} \le 1.0080$, $\mathrm{ESS} \ge 716$, $N_{\rm steps}/\tau \ge 11.2$): conditional 95% upper limits at $k_p=1.0\,h\,\mathrm{Mpc}^{-1}$ are $m_{s,95} = 1.401$ (`34pt_v2`), $1.860$ (`ext_z6to125`), and $2.325$ (`ext_blockcv_zevol`, varying by only $0.002$ vs. legacy 25-box calibration).
-- **JADES Clustering & Cross-Box Bias Invariance**: `ext_blockcv_zevol` predicts $b = 9.55^{+0.85}_{-1.96}$ and $A_w = 2.71^{+0.49}_{-1.01}$ at $z=10.6$ (observed $9.80\pm 1.74$ and $2.50\pm 1.10$); $256\,h^{-1}\mathrm{Mpc}$ linear-scale bias contrast matches within $0.26\sigma$ (`BT1/PL = 1.003`) and $0.16\sigma$ (`BT10/PL = 1.000`).
+- **Converged Uniform-Thinned MCMC bounds** ($\widehat{R} \le 1.0080$, $\mathrm{ESS} \ge 716$, $N_{\rm steps}/\tau \ge 11.2$, 2D histogram $L^1 \le 0.038$): conditional 95% upper limits at $k_p=1.0\,h\,\mathrm{Mpc}^{-1}$ are $m_{s,95} = 1.401$ (`34pt_v2`), $1.860$ (`ext_z6to125`), and $2.325$ (`ext_blockcv_zevol`, $\gamma_z = +0.33^{+0.69}_{-0.76}$; matching 8th grid profile $95\%$ $3.339$ vs. min / $3.631$ vs. PL).
+- **JADES Clustering & Cross-Box Bias Invariance**: Fixed-$A_s$ Limber bridge ($N(z)\propto n_{\rm gal}\,\mathrm{d}V/\mathrm{d}z$) matches Dalmasso et al. (2024): `ext_blockcv_zevol` predicts $b = 9.51^{+0.84}_{-2.17}$ and $A_w = 2.75^{+0.51}_{-1.14}$ at $z=10.6$ (observed $9.80\pm 1.74$ and $2.50\pm 1.10$; six-bin $\chi^2_b = 8.63$), while `BT1` achieves $\chi^2_b = 2.57$ (vs. $7.09$ for `PL`); $256\,h^{-1}\mathrm{Mpc}$ linear-scale bias contrast matches within $0.26\sigma$ (`BT1/PL = 1.003`) and $0.16\sigma$ (`BT10/PL = 1.000`).
+
+## Synced Venues
+
+- **GitHub Repository**: [`HainaHuang729/uvlf-clustering-bt`](https://github.com/HainaHuang729/uvlf-clustering-bt) (`paper/`, `scripts/`, `results/`, `review/`)
+- **Overleaf Project**: [`UVLF & Clustering BT (PRD)`](https://www.overleaf.com/project/6b025e925875e9e6644edfb1)
 
 ## Build Instructions
 

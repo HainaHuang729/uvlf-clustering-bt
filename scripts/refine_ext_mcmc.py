@@ -173,7 +173,8 @@ def _summarize_chain(
         ess_list.append(e_d)
 
     flat = traces_2.reshape(-1, ndim)
-    thin_idx = np.linspace(0, len(flat) - 1, min(8000, len(flat)), dtype=int)
+    thin_rng = np.random.default_rng(20261122)
+    thin_idx = np.sort(thin_rng.choice(len(flat), size=min(140000, len(flat)), replace=False))
     samples_thin = flat[thin_idx]
     np.savez_compressed(HERE / f"mcmc_{chain_name}.npz", samples=samples_thin, param_names=np.array(param_names))
 
@@ -193,16 +194,37 @@ def _summarize_chain(
     ms_samples = flat[:, 1]
     cond_ms95 = {}
     for kp_lm in rgm.LANDMARK_KPS:
-        in_win = np.abs(np.log10(kp_samples / kp_lm)) <= 0.12
+        dlog_kp = np.abs(np.log10(kp_samples / kp_lm))
+        in_win = dlog_kp <= 0.12
+        in_blue = in_win & (ms_samples >= p2.NS)
+        in_narrow = dlog_kp <= 0.05
+        rec_c: dict[str, Any] = {"n": int(np.sum(in_win)), "n_blue": int(np.sum(in_blue)), "n_narrow": int(np.sum(in_narrow))}
         if np.sum(in_win) >= 100:
             q68, q95 = np.percentile(ms_samples[in_win], [68.0, 95.0])
-            cond_ms95[str(kp_lm)] = {"n": int(np.sum(in_win)), "ms_68": float(q68), "ms_95": float(q95)}
+            rec_c["ms_68"] = float(q68)
+            rec_c["ms_95"] = float(q95)
         else:
-            cond_ms95[str(kp_lm)] = {"n": int(np.sum(in_win)), "ms_68": None, "ms_95": None}
+            rec_c["ms_68"] = None
+            rec_c["ms_95"] = None
+        if np.sum(in_blue) >= 100:
+            qb68, qb95 = np.percentile(ms_samples[in_blue], [68.0, 95.0])
+            rec_c["ms_68_blue"] = float(qb68)
+            rec_c["ms_95_blue"] = float(qb95)
+        else:
+            rec_c["ms_68_blue"] = None
+            rec_c["ms_95_blue"] = None
+        if np.sum(in_narrow) >= 100:
+            rec_c["ms_95_narrow"] = float(np.percentile(ms_samples[in_narrow], 95.0))
+        else:
+            rec_c["ms_95_narrow"] = None
+        cond_ms95[str(kp_lm)] = rec_c
 
     lkp_bins = np.linspace(lo0, hi0, 25)
     ms_bins = np.linspace(lo1, hi1, 25)
     hist2d, _, _ = np.histogram2d(flat[:, 0], ms_samples, bins=(lkp_bins, ms_bins))
+    h_thin, _, _ = np.histogram2d(samples_thin[:, 0], samples_thin[:, 1], bins=(lkp_bins, ms_bins))
+    thin_l1 = float(np.sum(np.abs(hist2d / hist2d.sum() - h_thin / h_thin.sum())))
+    assert thin_l1 < 0.05, f"Thinned histogram L1 drift too large for {chain_name}: {thin_l1:.4f}"
     h_sort = np.sort(hist2d.ravel())[::-1]
     cdf = np.cumsum(h_sort) / np.sum(h_sort)
     lvl68 = float(h_sort[np.searchsorted(cdf, 0.6827)])
@@ -222,7 +244,7 @@ def _summarize_chain(
         "min_nsteps_over_tau": float(n_steps / max(taus)),
         "param_stats": param_stats,
         "cond_ms95_by_kp": cond_ms95,
-        "hist2d": {"lkp_edges": lkp_bins.tolist(), "ms_edges": ms_bins.tolist(), "counts": hist2d.tolist(), "lvl68": lvl68, "lvl95": lvl95},
+        "hist2d": {"lkp_edges": lkp_bins.tolist(), "ms_edges": ms_bins.tolist(), "counts": hist2d.tolist(), "lvl68": lvl68, "lvl95": lvl95, "thin_l1": thin_l1},
         "samples_thin": samples_thin,
     }
 
