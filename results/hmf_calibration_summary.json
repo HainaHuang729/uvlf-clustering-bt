@@ -1,0 +1,81 @@
+{
+  "n_bins_total": 224,
+  "n_bins_25box": 114,
+  "n_bins_bigbox": 110,
+  "nu_range_raw": [
+    1.0137891930237286,
+    5.295142154400154
+  ],
+  "nu_clip_bounds": [
+    1.3,
+    5.5
+  ],
+  "weight_rule": "min(sqrt(N), sqrt(500))",
+  "coef_c0": 0.05312390653112253,
+  "coef_c1": 0.20623922424394434,
+  "raw_rms_all": 0.4568533210686759,
+  "cal_rms_all": 0.10562937673969468,
+  "val25_cal_rms": 0.08934573245783252,
+  "bigbox_cal_rms": 0.1201995077153976,
+  "per_model": {
+    "PL": {
+      "n_bins": 98,
+      "n_bins_25box": 36,
+      "n_bins_bigbox": 62,
+      "raw_d16_rms": 0.48981545269873755,
+      "raw_d16_median_ratio": 1.1971632782320232,
+      "cal_d16_rms": 0.11492638360233584,
+      "cal_d16_median_ratio": 0.9888584735232991,
+      "bigbox_cal_rms": 0.11813495721625787,
+      "bigbox_cal_median_ratio": 1.0255682719020975
+    },
+    "BT1": {
+      "n_bins": 66,
+      "n_bins_25box": 42,
+      "n_bins_bigbox": 24,
+      "raw_d16_rms": 0.4029174044319326,
+      "raw_d16_median_ratio": 1.16609054753696,
+      "cal_d16_rms": 0.08495391707841066,
+      "cal_d16_median_ratio": 1.0582408366172866,
+      "bigbox_cal_rms": 0.10944723546249527,
+      "bigbox_cal_median_ratio": 1.0706864804618446
+    },
+    "BT10": {
+      "n_bins": 60,
+      "n_bins_25box": 36,
+      "n_bins_bigbox": 24,
+      "raw_d16_rms": 0.4569002489667798,
+      "raw_d16_median_ratio": 1.1485058693151147,
+      "cal_d16_rms": 0.11019454798508553,
+      "cal_d16_median_ratio": 0.9757680163535494,
+      "bigbox_cal_rms": 0.13486394724889159,
+      "bigbox_cal_median_ratio": 1.0664435043483633
+    }
+  },
+  "leave_one_model_out": {
+    "PL": {
+      "train_coef": [
+        0.07751426790600577,
+        0.195691666726745
+      ],
+      "heldout_rms": 0.11855739894677407,
+      "heldout_median_ratio": 0.9657914476757042
+    },
+    "BT1": {
+      "train_coef": [
+        0.012134421444256714,
+        0.2286640709976064
+      ],
+      "heldout_rms": 0.1112401344508736,
+      "heldout_median_ratio": 1.0945230410670619
+    },
+    "BT10": {
+      "train_coef": [
+        0.062789773199207,
+        0.20369047067301344
+      ],
+      "heldout_rms": 0.11108140971113387,
+      "heldout_median_ratio": 0.9664457043821476
+    }
+  }
+}
