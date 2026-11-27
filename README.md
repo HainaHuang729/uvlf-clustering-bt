@@ -3,7 +3,7 @@
 **Track D (Fixed-$A_s$ *Planck* 2018 UV LF + Clustering Constraints, APS / Physical Review D)**  
 Author: Haina Huang (Department of Physics, The Chinese University of Hong Kong)
 
-This repository contains the standalone Track D manuscript, all 5 publication PDF figures, analysis/MCMC/plotting scripts, and closed cross-box calibration and inference receipts under the fixed primordial scalar amplitude $A_s$ (*Planck* 2018) convention. Fixed-$\sigma_8$ joint reionization constraints (**Track A**) are maintained in [`HainaHuang729/early-galaxies-reionization-bt`](https://github.com/HainaHuang729/early-galaxies-reionization-bt), and the 21-cm emulator methods (**Track B**) in [`HainaHuang729/BTemu`](https://github.com/HainaHuang729/BTemu).
+This repository contains the standalone Track D manuscript, all 5 publication PDF figures, analysis/MCMC/plotting scripts, and closed cross-box calibration and inference receipts under the fixed primordial scalar amplitude $A_s$ (*Planck* 2018) convention. Fixed-$\sigma_8$ joint reionization constraints (**Track A**) are maintained in [`HainaHuang729/early-galaxies-reionization-bt`](https://github.com/HainaHuang729/early-galaxies-reionization-bt), and the 21-cm emulator methods (**Track B**) in [`HainaHuang729/21cm-reionization-emulator`](https://github.com/HainaHuang729/21cm-reionization-emulator).
 
 ## Repository Layout
 
