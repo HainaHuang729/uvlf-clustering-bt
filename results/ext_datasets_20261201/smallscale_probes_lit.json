@@ -1,0 +1,30 @@
+{
+  "boera19_hires_lya": {
+    "source": "Boera et al. (2019, ApJ 872, 101; arXiv:1809.06980)",
+    "z_bins": [
+      4.2,
+      4.6,
+      5.0
+    ],
+    "log10_k_kms_range": [
+      -2.2,
+      -0.7
+    ],
+    "n_kbins": 16,
+    "note": "Probes up to k_vel = 10^-0.7 = 0.200 s/km (k ~ 16.0 h/Mpc at z=5.0), thermal/WDM regime m_WDM > 5.3 keV."
+  },
+  "nadler21_mw_sats": {
+    "source": "Nadler et al. (2021, PRL 126, 091101; arXiv:2008.00022)",
+    "m_WDM_95_keV": 6.5,
+    "lambda_fs_95_hkpc": 10.0,
+    "M_hm_formula": "5e8 * (m_WDM / 3 keV)^(-10/3) M_sun",
+    "derived_M_hm_95_msun": 37989449.29250713,
+    "note": "Milky Way satellite luminosity function constrains halo mass function down to ~10^8 M_sun (k_hm ~ 40 h/Mpc)."
+  },
+  "cobe_firas_and_pixie_mu": {
+    "firas_95_abs_mu": 9e-05,
+    "bianchini22_firas_reanalysis_95_abs_mu": 4.7e-05,
+    "pixie_forecast_95_abs_mu": 2e-08,
+    "window_formula_source": "Chluba, Erickcek & Ben-Dayan (2012, ApJ 758, 76)"
+  }
+}

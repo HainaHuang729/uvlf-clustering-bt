@@ -1,0 +1,82 @@
+{
+  "source": "Eilers et al. (2024, EIGER VI; arXiv:2403.07986)",
+  "cosmology_paper": {
+    "h": 0.6766,
+    "Om0": 0.3097,
+    "OL0": 0.6889
+  },
+  "flamingo_cosmo": {
+    "h": 0.681,
+    "Om0": 0.306,
+    "sigma8": 0.807
+  },
+  "z_mean": 6.25,
+  "z_range": [
+    5.95,
+    6.55
+  ],
+  "r0_GG_hmpc": 4.1,
+  "r0_GG_err_hmpc": 0.3,
+  "gamma_GG_fixed": 1.8,
+  "free_fit": {
+    "r0_GG_hmpc": 3.9,
+    "r0_GG_err": 0.4,
+    "gamma_GG": 1.9,
+    "gamma_err": 0.1
+  },
+  "flamingo_log10_Mhalo_min_OIII": {
+    "median": 10.56,
+    "err_plus": 0.05,
+    "err_minus": 0.03
+  },
+  "chi_GG_table2": [
+    {
+      "R_min_hmpc": 0.06,
+      "R_max_hmpc": 0.1,
+      "chi_GG": 26.0,
+      "chi_GG_err": 17.2
+    },
+    {
+      "R_min_hmpc": 0.1,
+      "R_max_hmpc": 0.18,
+      "chi_GG": 15.8,
+      "chi_GG_err": 8.0
+    },
+    {
+      "R_min_hmpc": 0.18,
+      "R_max_hmpc": 0.31,
+      "chi_GG": 13.2,
+      "chi_GG_err": 4.2
+    },
+    {
+      "R_min_hmpc": 0.31,
+      "R_max_hmpc": 0.56,
+      "chi_GG": 7.0,
+      "chi_GG_err": 2.0
+    },
+    {
+      "R_min_hmpc": 0.56,
+      "R_max_hmpc": 1.0,
+      "chi_GG": 4.9,
+      "chi_GG_err": 1.1
+    },
+    {
+      "R_min_hmpc": 1.0,
+      "R_max_hmpc": 1.77,
+      "chi_GG": 2.3,
+      "chi_GG_err": 0.5
+    },
+    {
+      "R_min_hmpc": 1.77,
+      "R_max_hmpc": 3.15,
+      "chi_GG": 1.0,
+      "chi_GG_err": 0.3
+    },
+    {
+      "R_min_hmpc": 3.15,
+      "R_max_hmpc": 5.6,
+      "chi_GG": 0.3,
+      "chi_GG_err": 0.2
+    }
+  ]
+}
