@@ -1,4 +1,4 @@
-# Cross-Box Calibrated High-Redshift Galaxy Luminosity Functions and Clustering Constraints on Small-Scale Matter Power
+# Small-Scale Matter Power Constraints from Cross-Box Calibrated High-Redshift UV Luminosity Functions and Galaxy Clustering
 
 **Track D (Fixed-$A_s$ *Planck* 2018 UV LF + Clustering Constraints, APS / Physical Review D)**  
 Author: Haina Huang (Department of Physics, The Chinese University of Hong Kong)
