@@ -6,7 +6,7 @@
 %Control: page (0) single
 %Control: year (1) truncated
 %Control: production of eprint (0) enabled
-\begin{thebibliography}{26}%
+\begin{thebibliography}{24}%
 \makeatletter
 \providecommand \@ifxundefined [1]{%
  \@ifx{#1\undefined}
@@ -50,27 +50,6 @@
 \providecommand \BibitemShut  [1]{\csname bibitem#1\endcsname}%
 \let\auto@bib@innerbib\@empty
 %</preamble>
-\bibitem [{\citenamefont {{Planck Collaboration}}(2020)}]{Planck2018}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{Planck
-  Collaboration}}},\ }\bibfield  {title} {\bibinfo {title} {{Planck} 2018
-  results. {VI}. {C}osmological parameters},\ }\href
-  {https://doi.org/10.1051/0004-6361/201833910} {\bibfield  {journal} {\bibinfo
-   {journal} {Astron. Astrophys.}\ }\textbf {\bibinfo {volume} {641}},\
-  \bibinfo {pages} {A6} (\bibinfo {year} {2020})}\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Chabanier}\ \emph {et~al.}(2019)\citenamefont
-  {Chabanier}, \citenamefont {Millea},\ and\ \citenamefont
-  {Palanque-Delabrouille}}]{Chabanier2019}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
-  {Chabanier}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Millea}},\
-  and\ \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
-  {Palanque-Delabrouille}},\ }\bibfield  {title} {\bibinfo {title} {Matter
-  power spectrum: from {Ly$\alpha$} forest to {CMB} scales},\ }\href
-  {https://doi.org/10.1093/mnras/stz2310} {\bibfield  {journal} {\bibinfo
-  {journal} {Mon. Not. R. Astron. Soc.}\ }\textbf {\bibinfo {volume} {489}},\
-  \bibinfo {pages} {2247} (\bibinfo {year} {2019})},\ \Eprint
-  {https://arxiv.org/abs/1905.08103} {arXiv:1905.08103} \BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Bouwens}\ \emph {et~al.}(2021)\citenamefont
   {Bouwens}, \citenamefont {Oesch}, \citenamefont {Stefanon}, \citenamefont
   {Illingworth}, \citenamefont {Labb{\'e}}, \citenamefont {Reddy},
@@ -110,6 +89,31 @@
   {\bibinfo  {journal} {Mon. Not. R. Astron. Soc.}\ }\textbf {\bibinfo {volume}
   {533}},\ \bibinfo {pages} {3222} (\bibinfo {year} {2024})},\ \Eprint
   {https://arxiv.org/abs/2403.03171} {arXiv:2403.03171} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Sabti}\ \emph {et~al.}(2022)\citenamefont {Sabti},
+  \citenamefont {Mu{\~n}oz},\ and\ \citenamefont {Blas}}]{Sabti2022}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Sabti}}, \bibinfo {author} {\bibfnamefont {J.~B.}\ \bibnamefont
+  {Mu{\~n}oz}},\ and\ \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Blas}},\ }\bibfield  {title} {\bibinfo {title} {New roads to the small-scale
+  universe: Measurements of the clustering of matter with the high-redshift
+  {UV} galaxy luminosity function},\ }\href
+  {https://doi.org/10.3847/2041-8213/ac5e9c} {\bibfield  {journal} {\bibinfo
+  {journal} {Astrophys. J. Lett.}\ }\textbf {\bibinfo {volume} {928}},\
+  \bibinfo {pages} {L20} (\bibinfo {year} {2022})},\ \Eprint
+  {https://arxiv.org/abs/2110.13161} {arXiv:2110.13161} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Sabti}\ \emph {et~al.}(2024)\citenamefont {Sabti},
+  \citenamefont {Mu{\~n}oz},\ and\ \citenamefont {Kamionkowski}}]{Sabti2024}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Sabti}}, \bibinfo {author} {\bibfnamefont {J.~B.}\ \bibnamefont
+  {Mu{\~n}oz}},\ and\ \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Kamionkowski}},\ }\bibfield  {title} {\bibinfo {title} {Insights from {HST}
+  into ultramassive galaxies and early-universe cosmology},\ }\href
+  {https://doi.org/10.1103/PhysRevLett.132.061002} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo {volume} {132}},\
+  \bibinfo {pages} {061002} (\bibinfo {year} {2024})},\ \Eprint
+  {https://arxiv.org/abs/2305.07049} {arXiv:2305.07049} \BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Parashari}\ and\ \citenamefont
   {Laha}(2023)}]{Parashari23JWSTPPS}%
   \BibitemOpen
@@ -133,100 +137,24 @@
   {\bibinfo {volume} {963}},\ \bibinfo {pages} {2} (\bibinfo {year} {2024})},\
   \Eprint {https://arxiv.org/abs/2306.11993} {arXiv:2306.11993} \BibitemShut
   {NoStop}%
-\bibitem [{\citenamefont {Mesinger}\ \emph {et~al.}(2011)\citenamefont
-  {Mesinger}, \citenamefont {Furlanetto},\ and\ \citenamefont
-  {Cen}}]{Mesinger2011}%
+\bibitem [{\citenamefont {Harikane}\ \emph {et~al.}(2022)\citenamefont
+  {Harikane}, \citenamefont {Ono}, \citenamefont {Ouchi}, \citenamefont {Liu},
+  \citenamefont {Sawicki}, \citenamefont {Shibuya} \emph
+  {et~al.}}]{Harikane2022}%
   \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
-  {Mesinger}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
-  {Furlanetto}},\ and\ \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
-  {Cen}},\ }\bibfield  {title} {\bibinfo {title} {{21cmFAST}: a fast,
-  seminumerical simulation of the high-redshift 21-cm signal},\ }\href
-  {https://doi.org/10.1111/j.1365-2966.2010.17731.x} {\bibfield  {journal}
-  {\bibinfo  {journal} {Mon. Not. R. Astron. Soc.}\ }\textbf {\bibinfo {volume}
-  {411}},\ \bibinfo {pages} {955} (\bibinfo {year} {2011})},\ \Eprint
-  {https://arxiv.org/abs/1003.3878} {arXiv:1003.3878} \BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Park}\ \emph {et~al.}(2019)\citenamefont {Park},
-  \citenamefont {Mesinger}, \citenamefont {Greig},\ and\ \citenamefont
-  {Gillet}}]{Park2019}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
-  {Park}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Mesinger}},
-  \bibinfo {author} {\bibfnamefont {B.}~\bibnamefont {Greig}},\ and\ \bibinfo
-  {author} {\bibfnamefont {N.}~\bibnamefont {Gillet}},\ }\bibfield  {title}
-  {\bibinfo {title} {Inferring the astrophysics of reionization and cosmic dawn
-  from galaxy luminosity functions and the {21-cm} signal},\ }\href
-  {https://doi.org/10.1093/mnras/stz032} {\bibfield  {journal} {\bibinfo
-  {journal} {Mon. Not. R. Astron. Soc.}\ }\textbf {\bibinfo {volume} {484}},\
-  \bibinfo {pages} {933} (\bibinfo {year} {2019})},\ \Eprint
-  {https://arxiv.org/abs/1809.08995} {arXiv:1809.08995 [astro-ph.GA]}
-  \BibitemShut {NoStop}%
-\bibitem [{\citenamefont {{Planck Collaboration}}(2016)}]{Planck2015}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{Planck
-  Collaboration}}},\ }\bibfield  {title} {\bibinfo {title} {{Planck} 2015
-  results. {XIII}. {C}osmological parameters},\ }\href
-  {https://doi.org/10.1051/0004-6361/201525830} {\bibfield  {journal} {\bibinfo
-   {journal} {Astron. Astrophys.}\ }\textbf {\bibinfo {volume} {594}},\
-  \bibinfo {pages} {A13} (\bibinfo {year} {2016})},\ \Eprint
-  {https://arxiv.org/abs/1502.01589} {arXiv:1502.01589} \BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Schaller}\ \emph {et~al.}(2024)\citenamefont
-  {Schaller}, \citenamefont {Borrow}, \citenamefont {Draper} \emph
-  {et~al.}}]{Schaller2024SWIFT}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
-  {Schaller}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Borrow}},
-  \bibinfo {author} {\bibfnamefont {P.~W.}\ \bibnamefont {Draper}}, \emph
-  {et~al.},\ }\bibfield  {title} {\bibinfo {title} {{SWIFT}: A modern highly
-  parallel gravity and smoothed particle hydrodynamics solver for astrophysical
-  and cosmological applications},\ }\href
-  {https://doi.org/10.1093/mnras/stae922} {\bibfield  {journal} {\bibinfo
-  {journal} {Mon. Not. R. Astron. Soc.}\ }\textbf {\bibinfo {volume} {530}},\
-  \bibinfo {pages} {2378} (\bibinfo {year} {2024})},\ \Eprint
-  {https://arxiv.org/abs/2305.13380} {arXiv:2305.13380} \BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Sheth}\ and\ \citenamefont
-  {Tormen}(1999)}]{ShethTormen1999}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~K.}\ \bibnamefont
-  {Sheth}}\ and\ \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Tormen}},\
-  }\bibfield  {title} {\bibinfo {title} {Large-scale bias and the peak
-  background split},\ }\href {https://doi.org/10.1046/j.1365-8711.1999.02692.x}
-  {\bibfield  {journal} {\bibinfo  {journal} {Mon. Not. R. Astron. Soc.}\
-  }\textbf {\bibinfo {volume} {308}},\ \bibinfo {pages} {119} (\bibinfo {year}
-  {1999})},\ \Eprint {https://arxiv.org/abs/astro-ph/9901122}
-  {arXiv:astro-ph/9901122} \BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Reed}\ \emph {et~al.}(2007)\citenamefont {Reed},
-  \citenamefont {Bower}, \citenamefont {Frenk}, \citenamefont {Jenkins},\ and\
-  \citenamefont {Theuns}}]{Reed2007}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.~S.}\ \bibnamefont
-  {Reed}}, \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont {Bower}},
-  \bibinfo {author} {\bibfnamefont {C.~S.}\ \bibnamefont {Frenk}}, \bibinfo
-  {author} {\bibfnamefont {A.}~\bibnamefont {Jenkins}},\ and\ \bibinfo {author}
-  {\bibfnamefont {T.}~\bibnamefont {Theuns}},\ }\bibfield  {title} {\bibinfo
-  {title} {The halo mass function from the dark ages through the present day},\
-  }\href {https://doi.org/10.1111/j.1365-2966.2006.11204.x} {\bibfield
-  {journal} {\bibinfo  {journal} {Mon. Not. R. Astron. Soc.}\ }\textbf
-  {\bibinfo {volume} {374}},\ \bibinfo {pages} {2} (\bibinfo {year}
-  {2007})}\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Despali}\ \emph {et~al.}(2016)\citenamefont
-  {Despali}, \citenamefont {Giocoli}, \citenamefont {Angulo}, \citenamefont
-  {Tormen}, \citenamefont {Sheth}, \citenamefont {Baso},\ and\ \citenamefont
-  {Moscardini}}]{Despali2016}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
-  {Despali}}, \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Giocoli}},
-  \bibinfo {author} {\bibfnamefont {R.~E.}\ \bibnamefont {Angulo}}, \bibinfo
-  {author} {\bibfnamefont {G.}~\bibnamefont {Tormen}}, \bibinfo {author}
-  {\bibfnamefont {R.~K.}\ \bibnamefont {Sheth}}, \bibinfo {author}
-  {\bibfnamefont {G.}~\bibnamefont {Baso}},\ and\ \bibinfo {author}
-  {\bibfnamefont {L.}~\bibnamefont {Moscardini}},\ }\bibfield  {title}
-  {\bibinfo {title} {The universality of the virial halo mass function and
-  models for non-universality of other halo definitions},\ }\href
-  {https://doi.org/10.1093/mnras/stv2842} {\bibfield  {journal} {\bibinfo
-  {journal} {Mon. Not. R. Astron. Soc.}\ }\textbf {\bibinfo {volume} {456}},\
-  \bibinfo {pages} {2486} (\bibinfo {year} {2016})},\ \Eprint
-  {https://arxiv.org/abs/1507.05627} {arXiv:1507.05627} \BibitemShut {NoStop}%
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont
+  {Harikane}}, \bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont {Ono}},
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Ouchi}}, \bibinfo
+  {author} {\bibfnamefont {C.}~\bibnamefont {Liu}}, \bibinfo {author}
+  {\bibfnamefont {M.}~\bibnamefont {Sawicki}}, \bibinfo {author} {\bibfnamefont
+  {T.}~\bibnamefont {Shibuya}}, \emph {et~al.},\ }\bibfield  {title} {\bibinfo
+  {title} {{GOLDRUSH}. {IV}. {Luminosity} functions and clustering revealed
+  with {$\sim$4,000,000} galaxies at {$z\sim 2$--7}: Galaxy--{AGN} transition,
+  star formation efficiency, and implication for evolution at {$z>10$}},\
+  }\href {https://doi.org/10.3847/1538-4365/ac3dfc} {\bibfield  {journal}
+  {\bibinfo  {journal} {Astrophys. J. Suppl. Ser.}\ }\textbf {\bibinfo {volume}
+  {259}},\ \bibinfo {pages} {20} (\bibinfo {year} {2022})},\ \Eprint
+  {https://arxiv.org/abs/2108.01090} {arXiv:2108.01090} \BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Mason}\ \emph {et~al.}(2023)\citenamefont {Mason},
   \citenamefont {Trenti},\ and\ \citenamefont {Treu}}]{Mason2023}%
   \BibitemOpen
@@ -251,64 +179,42 @@
   {\bibfield  {journal} {\bibinfo  {journal} {Mon. Not. R. Astron. Soc.}\
   }\textbf {\bibinfo {volume} {525}},\ \bibinfo {pages} {3254} (\bibinfo {year}
   {2023})}\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Bouwens}\ \emph {et~al.}(2014)\citenamefont
-  {Bouwens}, \citenamefont {Illingworth}, \citenamefont {Oesch}, \citenamefont
-  {Labb{\'e}}, \citenamefont {van Dokkum}, \citenamefont {Trenti},
-  \citenamefont {Franx}, \citenamefont {Smit}, \citenamefont {Gonzalez},\ and\
-  \citenamefont {Magee}}]{Bouwens2014}%
+\bibitem [{\citenamefont {Kravtsov}\ and\ \citenamefont
+  {Belokurov}(2024)}]{Kravtsov2024}%
   \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~J.}\ \bibnamefont
-  {Bouwens}}, \bibinfo {author} {\bibfnamefont {G.~D.}\ \bibnamefont
-  {Illingworth}}, \bibinfo {author} {\bibfnamefont {P.~A.}\ \bibnamefont
-  {Oesch}}, \bibinfo {author} {\bibfnamefont {I.}~\bibnamefont {Labb{\'e}}},
-  \bibinfo {author} {\bibfnamefont {P.~G.}\ \bibnamefont {van Dokkum}},
-  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Trenti}}, \bibinfo
-  {author} {\bibfnamefont {M.}~\bibnamefont {Franx}}, \bibinfo {author}
-  {\bibfnamefont {R.}~\bibnamefont {Smit}}, \bibinfo {author} {\bibfnamefont
-  {V.}~\bibnamefont {Gonzalez}},\ and\ \bibinfo {author} {\bibfnamefont
-  {D.}~\bibnamefont {Magee}},\ }\bibfield  {title} {\bibinfo {title}
-  {{UV}-continuum slopes of $>4000$ $z\sim4$--8 galaxies from the {HUDF/XDF},
-  {HUDF09}, {ERS}, {CANDELS-South}, and {CANDELS-North} fields},\ }\href
-  {https://doi.org/10.1088/0004-637X/793/2/115} {\bibfield  {journal} {\bibinfo
-   {journal} {Astrophys. J.}\ }\textbf {\bibinfo {volume} {793}},\ \bibinfo
-  {pages} {115} (\bibinfo {year} {2014})}\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Meurer}\ \emph {et~al.}(1999)\citenamefont {Meurer},
-  \citenamefont {Heckman},\ and\ \citenamefont {Calzetti}}]{Meurer1999}%
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Kravtsov}}\ and\ \bibinfo {author} {\bibfnamefont {V.}~\bibnamefont
+  {Belokurov}},\ }\bibfield  {title} {\bibinfo {title} {Stochastic star
+  formation and the abundance of {$z>10$} {UV}-bright galaxies},\ }\href@noop
+  {} {\bibfield  {journal} {\bibinfo  {journal} {arXiv e-prints}\ } (\bibinfo
+  {year} {2024})},\ \Eprint {https://arxiv.org/abs/2405.04578}
+  {arXiv:2405.04578 [astro-ph.GA]} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Conroy}\ \emph {et~al.}(2006)\citenamefont {Conroy},
+  \citenamefont {Wechsler},\ and\ \citenamefont {Kravtsov}}]{Conroy2006}%
   \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.~R.}\ \bibnamefont
-  {Meurer}}, \bibinfo {author} {\bibfnamefont {T.~M.}\ \bibnamefont
-  {Heckman}},\ and\ \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
-  {Calzetti}},\ }\bibfield  {title} {\bibinfo {title} {Dust absorption and the
-  ultraviolet luminosity density at $z\approx3$ as calibrated by local
-  starburst galaxies},\ }\href {https://doi.org/10.1086/307523} {\bibfield
-  {journal} {\bibinfo  {journal} {Astrophys. J.}\ }\textbf {\bibinfo {volume}
-  {521}},\ \bibinfo {pages} {64} (\bibinfo {year} {1999})}\BibitemShut
-  {NoStop}%
-\bibitem [{\citenamefont {Trenti}\ and\ \citenamefont
-  {Stiavelli}(2008)}]{Trenti2008}%
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Conroy}}, \bibinfo {author} {\bibfnamefont {R.~H.}\ \bibnamefont
+  {Wechsler}},\ and\ \bibinfo {author} {\bibfnamefont {A.~V.}\ \bibnamefont
+  {Kravtsov}},\ }\bibfield  {title} {\bibinfo {title} {Modeling
+  luminosity-dependent galaxy clustering through cosmic time},\ }\href
+  {https://doi.org/10.1086/503602} {\bibfield  {journal} {\bibinfo  {journal}
+  {Astrophys. J.}\ }\textbf {\bibinfo {volume} {647}},\ \bibinfo {pages} {201}
+  (\bibinfo {year} {2006})},\ \Eprint {https://arxiv.org/abs/astro-ph/0512234}
+  {arXiv:astro-ph/0512234} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Mu{\~n}oz}\ \emph {et~al.}(2023)\citenamefont
+  {Mu{\~n}oz}, \citenamefont {Mirocha}, \citenamefont {Furlanetto},\ and\
+  \citenamefont {Sabti}}]{Munoz2023}%
   \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
-  {Trenti}}\ and\ \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
-  {Stiavelli}},\ }\bibfield  {title} {\bibinfo {title} {Cosmic variance and its
-  effect on the luminosity function determination in deep high-$z$ galaxy
-  surveys},\ }\href {https://doi.org/10.1086/528674} {\bibfield  {journal}
-  {\bibinfo  {journal} {Astrophys. J.}\ }\textbf {\bibinfo {volume} {676}},\
-  \bibinfo {pages} {767} (\bibinfo {year} {2008})}\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {McGibbon}\ \emph {et~al.}(2025)\citenamefont
-  {McGibbon}, \citenamefont {Helly}, \citenamefont {Schaye}, \citenamefont
-  {Schaller},\ and\ \citenamefont {Vandenbroucke}}]{McGibbon2025SOAP}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
-  {McGibbon}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Helly}},
-  \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Schaye}}, \bibinfo
-  {author} {\bibfnamefont {M.}~\bibnamefont {Schaller}},\ and\ \bibinfo
-  {author} {\bibfnamefont {B.}~\bibnamefont {Vandenbroucke}},\ }\bibfield
-  {title} {\bibinfo {title} {{SOAP}: A python package for calculating the
-  properties of galaxies and halos formed in cosmological simulations},\ }\href
-  {https://doi.org/10.21105/joss.08252} {\bibfield  {journal} {\bibinfo
-  {journal} {J. Open Source Softw.}\ }\textbf {\bibinfo {volume} {10}},\
-  \bibinfo {pages} {8252} (\bibinfo {year} {2025})},\ \Eprint
-  {https://arxiv.org/abs/2507.22669} {arXiv:2507.22669} \BibitemShut {NoStop}%
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.~B.}\ \bibnamefont
+  {Mu{\~n}oz}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Mirocha}},
+  \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Furlanetto}},\ and\
+  \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont {Sabti}},\ }\bibfield
+  {title} {\bibinfo {title} {Breaking degeneracies in the first galaxies with
+  clustering},\ }\href {https://doi.org/10.1093/mnrasl/slad115} {\bibfield
+  {journal} {\bibinfo  {journal} {Mon. Not. R. Astron. Soc. Lett.}\ }\textbf
+  {\bibinfo {volume} {526}},\ \bibinfo {pages} {L47} (\bibinfo {year}
+  {2023})},\ \Eprint {https://arxiv.org/abs/2306.09403} {arXiv:2306.09403}
+  \BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Dalmasso}\ \emph {et~al.}(2024)\citenamefont
   {Dalmasso}, \citenamefont {Leethochawalit}, \citenamefont {Trenti},\ and\
   \citenamefont {Boyett}}]{Dalmasso2024}%
@@ -323,63 +229,40 @@
   {journal} {Mon. Not. R. Astron. Soc.}\ }\textbf {\bibinfo {volume} {533}},\
   \bibinfo {pages} {2391} (\bibinfo {year} {2024})},\ \Eprint
   {https://arxiv.org/abs/2402.18052} {arXiv:2402.18052} \BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Bouwens}\ \emph {et~al.}(2015)\citenamefont
-  {Bouwens}, \citenamefont {Illingworth}, \citenamefont {Oesch}, \citenamefont
-  {Trenti}, \citenamefont {Labb{\'e}} \emph {et~al.}}]{Bouwens2015}%
+\bibitem [{\citenamefont {{Planck Collaboration}}(2020)}]{Planck2018}%
   \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~J.}\ \bibnamefont
-  {Bouwens}}, \bibinfo {author} {\bibfnamefont {G.~D.}\ \bibnamefont
-  {Illingworth}}, \bibinfo {author} {\bibfnamefont {P.~A.}\ \bibnamefont
-  {Oesch}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Trenti}},
-  \bibinfo {author} {\bibfnamefont {I.}~\bibnamefont {Labb{\'e}}}, \emph
-  {et~al.},\ }\bibfield  {title} {\bibinfo {title} {{UV} luminosity functions
-  at redshifts $z\sim4$ to $z\sim10$: 10,000 galaxies from {HST} legacy
-  fields},\ }\href {https://doi.org/10.1088/0004-637X/803/1/34} {\bibfield
-  {journal} {\bibinfo  {journal} {Astrophys. J.}\ }\textbf {\bibinfo {volume}
-  {803}},\ \bibinfo {pages} {34} (\bibinfo {year} {2015})},\ \Eprint
-  {https://arxiv.org/abs/1403.4295} {arXiv:1403.4295} \BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Bouwens}\ \emph {et~al.}(2017)\citenamefont
-  {Bouwens}, \citenamefont {Oesch}, \citenamefont {Illingworth}, \citenamefont
-  {Ellis},\ and\ \citenamefont {Stefanon}}]{Bouwens2017}%
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{Planck
+  Collaboration}}},\ }\bibfield  {title} {\bibinfo {title} {{Planck} 2018
+  results. {VI}. {C}osmological parameters},\ }\href
+  {https://doi.org/10.1051/0004-6361/201833910} {\bibfield  {journal} {\bibinfo
+   {journal} {Astron. Astrophys.}\ }\textbf {\bibinfo {volume} {641}},\
+  \bibinfo {pages} {A6} (\bibinfo {year} {2020})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Park}\ \emph {et~al.}(2019)\citenamefont {Park},
+  \citenamefont {Mesinger}, \citenamefont {Greig},\ and\ \citenamefont
+  {Gillet}}]{Park2019}%
   \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~J.}\ \bibnamefont
-  {Bouwens}}, \bibinfo {author} {\bibfnamefont {P.~A.}\ \bibnamefont {Oesch}},
-  \bibinfo {author} {\bibfnamefont {G.~D.}\ \bibnamefont {Illingworth}},
-  \bibinfo {author} {\bibfnamefont {R.~S.}\ \bibnamefont {Ellis}},\ and\
-  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Stefanon}},\ }\bibfield
-  {title} {\bibinfo {title} {The $z\sim6$ luminosity function fainter than
-  $-15$ mag from the {Hubble Frontier Fields}: The impact of magnification
-  uncertainties},\ }\href {https://doi.org/10.3847/1538-4357/aa70a4} {\bibfield
-   {journal} {\bibinfo  {journal} {Astrophys. J.}\ }\textbf {\bibinfo {volume}
-  {843}},\ \bibinfo {pages} {129} (\bibinfo {year} {2017})},\ \Eprint
-  {https://arxiv.org/abs/1610.00283} {arXiv:1610.00283} \BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Foreman-Mackey}\ \emph {et~al.}(2013)\citenamefont
-  {Foreman-Mackey}, \citenamefont {Hogg}, \citenamefont {Lang},\ and\
-  \citenamefont {Goodman}}]{ForemanMackey2013}%
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Park}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Mesinger}},
+  \bibinfo {author} {\bibfnamefont {B.}~\bibnamefont {Greig}},\ and\ \bibinfo
+  {author} {\bibfnamefont {N.}~\bibnamefont {Gillet}},\ }\bibfield  {title}
+  {\bibinfo {title} {Inferring the astrophysics of reionization and cosmic dawn
+  from galaxy luminosity functions and the {21-cm} signal},\ }\href
+  {https://doi.org/10.1093/mnras/stz032} {\bibfield  {journal} {\bibinfo
+  {journal} {Mon. Not. R. Astron. Soc.}\ }\textbf {\bibinfo {volume} {484}},\
+  \bibinfo {pages} {933} (\bibinfo {year} {2019})},\ \Eprint
+  {https://arxiv.org/abs/1809.08995} {arXiv:1809.08995 [astro-ph.GA]}
+  \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Sheth}\ and\ \citenamefont
+  {Tormen}(1999)}]{ShethTormen1999}%
   \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
-  {Foreman-Mackey}}, \bibinfo {author} {\bibfnamefont {D.~W.}\ \bibnamefont
-  {Hogg}}, \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {Lang}},\ and\
-  \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Goodman}},\ }\bibfield
-  {title} {\bibinfo {title} {\texttt{emcee}: The {MCMC} hammer},\ }\href
-  {https://doi.org/10.1086/670067} {\bibfield  {journal} {\bibinfo  {journal}
-  {Publ. Astron. Soc. Pac.}\ }\textbf {\bibinfo {volume} {125}},\ \bibinfo
-  {pages} {306} (\bibinfo {year} {2013})}\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Vehtari}\ \emph {et~al.}(2021)\citenamefont
-  {Vehtari}, \citenamefont {Gelman}, \citenamefont {Simpson}, \citenamefont
-  {Carpenter},\ and\ \citenamefont {B{\"u}rkner}}]{Vehtari2021}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
-  {Vehtari}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Gelman}},
-  \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {Simpson}}, \bibinfo
-  {author} {\bibfnamefont {B.}~\bibnamefont {Carpenter}},\ and\ \bibinfo
-  {author} {\bibfnamefont {P.-C.}\ \bibnamefont {B{\"u}rkner}},\ }\bibfield
-  {title} {\bibinfo {title} {Rank-normalization, folding, and localization: An
-  improved {$\widehat R$} for assessing convergence of {MCMC}},\ }\href
-  {https://doi.org/10.1214/20-BA1221} {\bibfield  {journal} {\bibinfo
-  {journal} {Bayesian Anal.}\ }\textbf {\bibinfo {volume} {16}},\ \bibinfo
-  {pages} {667} (\bibinfo {year} {2021})},\ \Eprint
-  {https://arxiv.org/abs/1903.08008} {arXiv:1903.08008} \BibitemShut {NoStop}%
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~K.}\ \bibnamefont
+  {Sheth}}\ and\ \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Tormen}},\
+  }\bibfield  {title} {\bibinfo {title} {Large-scale bias and the peak
+  background split},\ }\href {https://doi.org/10.1046/j.1365-8711.1999.02692.x}
+  {\bibfield  {journal} {\bibinfo  {journal} {Mon. Not. R. Astron. Soc.}\
+  }\textbf {\bibinfo {volume} {308}},\ \bibinfo {pages} {119} (\bibinfo {year}
+  {1999})},\ \Eprint {https://arxiv.org/abs/astro-ph/9901122}
+  {arXiv:astro-ph/9901122} \BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Tinker}\ \emph {et~al.}(2010)\citenamefont {Tinker},
   \citenamefont {Robertson}, \citenamefont {Kravtsov}, \citenamefont {Klypin},
   \citenamefont {Warren}, \citenamefont {Yepes},\ and\ \citenamefont
@@ -398,23 +281,94 @@
    {journal} {Astrophys. J.}\ }\textbf {\bibinfo {volume} {724}},\ \bibinfo
   {pages} {878} (\bibinfo {year} {2010})},\ \Eprint
   {https://arxiv.org/abs/1001.3162} {arXiv:1001.3162} \BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Forouhar~Moreno}\ \emph {et~al.}(2025)\citenamefont
-  {Forouhar~Moreno}, \citenamefont {Helly}, \citenamefont {McGibbon},
-  \citenamefont {Schaye}, \citenamefont {Schaller}, \citenamefont {Han},
-  \citenamefont {Kugel},\ and\ \citenamefont
-  {Bah{\'e}}}]{ForouharMoreno2025HBT}%
+\bibitem [{\citenamefont {Charnes}\ and\ \citenamefont
+  {Cooper}(1962)}]{Charnes1962}%
   \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {V.~J.}\ \bibnamefont
-  {Forouhar~Moreno}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
-  {Helly}}, \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont {McGibbon}},
-  \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Schaye}}, \bibinfo
-  {author} {\bibfnamefont {M.}~\bibnamefont {Schaller}}, \bibinfo {author}
-  {\bibfnamefont {J.}~\bibnamefont {Han}}, \bibinfo {author} {\bibfnamefont
-  {R.}~\bibnamefont {Kugel}},\ and\ \bibinfo {author} {\bibfnamefont {Y.~M.}\
-  \bibnamefont {Bah{\'e}}},\ }\bibfield  {title} {\bibinfo {title} {Assessing
-  subhalo finders in cosmological hydrodynamical simulations},\ }\href
-  {https://doi.org/10.1093/mnras/staf1478} {\bibfield  {journal} {\bibinfo
-  {journal} {Mon. Not. R. Astron. Soc.}\ }\textbf {\bibinfo {volume} {543}},\
-  \bibinfo {pages} {1339} (\bibinfo {year} {2025})},\ \Eprint
-  {https://arxiv.org/abs/2502.06932} {arXiv:2502.06932} \BibitemShut {NoStop}%
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Charnes}}\ and\ \bibinfo {author} {\bibfnamefont {W.~W.}\ \bibnamefont
+  {Cooper}},\ }\bibfield  {title} {\bibinfo {title} {Programming with linear
+  fractional functionals},\ }\href {https://doi.org/10.1002/nav.3800090303}
+  {\bibfield  {journal} {\bibinfo  {journal} {Naval Res. Logist. Q.}\ }\textbf
+  {\bibinfo {volume} {9}},\ \bibinfo {pages} {181} (\bibinfo {year}
+  {1962})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Davies}(1987)}]{Davies1987}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.~B.}\ \bibnamefont
+  {Davies}},\ }\bibfield  {title} {\bibinfo {title} {Hypothesis testing when a
+  nuisance parameter is present only under the alternative},\ }\href
+  {https://doi.org/10.1093/biomet/74.1.33} {\bibfield  {journal} {\bibinfo
+  {journal} {Biometrika}\ }\textbf {\bibinfo {volume} {74}},\ \bibinfo {pages}
+  {33} (\bibinfo {year} {1987})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Despali}\ \emph {et~al.}(2016)\citenamefont
+  {Despali}, \citenamefont {Giocoli}, \citenamefont {Angulo}, \citenamefont
+  {Tormen}, \citenamefont {Sheth}, \citenamefont {Baso},\ and\ \citenamefont
+  {Moscardini}}]{Despali2016}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Despali}}, \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Giocoli}},
+  \bibinfo {author} {\bibfnamefont {R.~E.}\ \bibnamefont {Angulo}}, \bibinfo
+  {author} {\bibfnamefont {G.}~\bibnamefont {Tormen}}, \bibinfo {author}
+  {\bibfnamefont {R.~K.}\ \bibnamefont {Sheth}}, \bibinfo {author}
+  {\bibfnamefont {G.}~\bibnamefont {Baso}},\ and\ \bibinfo {author}
+  {\bibfnamefont {L.}~\bibnamefont {Moscardini}},\ }\bibfield  {title}
+  {\bibinfo {title} {The universality of the virial halo mass function and
+  models for non-universality of other halo definitions},\ }\href
+  {https://doi.org/10.1093/mnras/stv2842} {\bibfield  {journal} {\bibinfo
+  {journal} {Mon. Not. R. Astron. Soc.}\ }\textbf {\bibinfo {volume} {456}},\
+  \bibinfo {pages} {2486} (\bibinfo {year} {2016})},\ \Eprint
+  {https://arxiv.org/abs/1507.05627} {arXiv:1507.05627} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Eilers}\ \emph {et~al.}(2024)\citenamefont {Eilers},
+  \citenamefont {Mackenzie}, \citenamefont {Pizzati}, \citenamefont {Matthee},
+  \citenamefont {Hennawi} \emph {et~al.}}]{Eilers2024}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.-C.}\ \bibnamefont
+  {Eilers}}, \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont {Mackenzie}},
+  \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont {Pizzati}}, \bibinfo
+  {author} {\bibfnamefont {J.}~\bibnamefont {Matthee}}, \bibinfo {author}
+  {\bibfnamefont {J.~F.}\ \bibnamefont {Hennawi}}, \emph {et~al.},\ }\bibfield
+  {title} {\bibinfo {title} {{EIGER VI}. {The} correlation function, host halo
+  mass, and duty cycle of luminous quasars at {$z\gtrsim 6$}},\ }\href
+  {https://doi.org/10.3847/1538-4357/ad778b} {\bibfield  {journal} {\bibinfo
+  {journal} {Astrophys. J.}\ }\textbf {\bibinfo {volume} {974}},\ \bibinfo
+  {pages} {275} (\bibinfo {year} {2024})},\ \Eprint
+  {https://arxiv.org/abs/2403.07986} {arXiv:2403.07986} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Boera}\ \emph {et~al.}(2019)\citenamefont {Boera},
+  \citenamefont {Becker}, \citenamefont {Bolton},\ and\ \citenamefont
+  {Nasir}}]{Boera2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Boera}}, \bibinfo {author} {\bibfnamefont {G.~D.}\ \bibnamefont {Becker}},
+  \bibinfo {author} {\bibfnamefont {J.~S.}\ \bibnamefont {Bolton}},\ and\
+  \bibinfo {author} {\bibfnamefont {F.}~\bibnamefont {Nasir}},\ }\bibfield
+  {title} {\bibinfo {title} {Revealing reionization with the thermal history of
+  the intergalactic medium: New constraints from the {Ly$\alpha$} flux power
+  spectrum},\ }\href {https://doi.org/10.3847/1538-4357/aafee4} {\bibfield
+  {journal} {\bibinfo  {journal} {Astrophys. J.}\ }\textbf {\bibinfo {volume}
+  {872}},\ \bibinfo {pages} {101} (\bibinfo {year} {2019})},\ \Eprint
+  {https://arxiv.org/abs/1809.06980} {arXiv:1809.06980} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Trenti}\ and\ \citenamefont
+  {Stiavelli}(2008)}]{Trenti2008}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Trenti}}\ and\ \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Stiavelli}},\ }\bibfield  {title} {\bibinfo {title} {Cosmic variance and its
+  effect on the luminosity function determination in deep high-$z$ galaxy
+  surveys},\ }\href {https://doi.org/10.1086/528674} {\bibfield  {journal}
+  {\bibinfo  {journal} {Astrophys. J.}\ }\textbf {\bibinfo {volume} {676}},\
+  \bibinfo {pages} {767} (\bibinfo {year} {2008})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Nadler}\ \emph {et~al.}(2021)\citenamefont {Nadler},
+  \citenamefont {Drlica-Wagner}, \citenamefont {Bechtol}, \citenamefont {Mau},
+  \citenamefont {Wechsler} \emph {et~al.}}]{Nadler2021}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.~O.}\ \bibnamefont
+  {Nadler}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Drlica-Wagner}}, \bibinfo {author} {\bibfnamefont {K.}~\bibnamefont
+  {Bechtol}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Mau}},
+  \bibinfo {author} {\bibfnamefont {R.~H.}\ \bibnamefont {Wechsler}}, \emph
+  {et~al.},\ }\bibfield  {title} {\bibinfo {title} {Constraints on dark matter
+  properties from observations of {Milky Way} satellite galaxies},\ }\href
+  {https://doi.org/10.1103/PhysRevLett.126.091101} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo {volume} {126}},\
+  \bibinfo {pages} {091101} (\bibinfo {year} {2021})},\ \Eprint
+  {https://arxiv.org/abs/2008.00022} {arXiv:2008.00022} \BibitemShut {NoStop}%
 \end{thebibliography}%
