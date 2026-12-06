@@ -6,7 +6,7 @@
 %Control: page (0) single
 %Control: year (1) truncated
 %Control: production of eprint (0) enabled
-\begin{thebibliography}{24}%
+\begin{thebibliography}{25}%
 \makeatletter
 \providecommand \@ifxundefined [1]{%
  \@ifx{#1\undefined}
@@ -332,6 +332,25 @@
   {journal} {Astrophys. J.}\ }\textbf {\bibinfo {volume} {974}},\ \bibinfo
   {pages} {275} (\bibinfo {year} {2024})},\ \Eprint
   {https://arxiv.org/abs/2403.07986} {arXiv:2403.07986} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Trenti}\ and\ \citenamefont
+  {Stiavelli}(2008)}]{Trenti2008}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Trenti}}\ and\ \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Stiavelli}},\ }\bibfield  {title} {\bibinfo {title} {Cosmic variance and its
+  effect on the luminosity function determination in deep high-$z$ galaxy
+  surveys},\ }\href {https://doi.org/10.1086/528674} {\bibfield  {journal}
+  {\bibinfo  {journal} {Astrophys. J.}\ }\textbf {\bibinfo {volume} {676}},\
+  \bibinfo {pages} {767} (\bibinfo {year} {2008})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Mu{\~n}oz}\ \emph {et~al.}(2026)\citenamefont
+  {Mu{\~n}oz} \emph {et~al.}}]{Munoz2026GLIMPSE}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.~B.}\ \bibnamefont
+  {Mu{\~n}oz}} \emph {et~al.},\ }\bibfield  {title} {\bibinfo {title} {A
+  {GLIMPSE} of dark matter: {JWST} constraints on early structure formation},\
+  }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal} {arXiv e-prints}\ }
+  (\bibinfo {year} {2026})},\ \Eprint {https://arxiv.org/abs/2610.37751}
+  {arXiv:2610.37751 [astro-ph.CO]} \BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Boera}\ \emph {et~al.}(2019)\citenamefont {Boera},
   \citenamefont {Becker}, \citenamefont {Bolton},\ and\ \citenamefont
   {Nasir}}]{Boera2019}%
@@ -346,16 +365,6 @@
   {journal} {\bibinfo  {journal} {Astrophys. J.}\ }\textbf {\bibinfo {volume}
   {872}},\ \bibinfo {pages} {101} (\bibinfo {year} {2019})},\ \Eprint
   {https://arxiv.org/abs/1809.06980} {arXiv:1809.06980} \BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Trenti}\ and\ \citenamefont
-  {Stiavelli}(2008)}]{Trenti2008}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
-  {Trenti}}\ and\ \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
-  {Stiavelli}},\ }\bibfield  {title} {\bibinfo {title} {Cosmic variance and its
-  effect on the luminosity function determination in deep high-$z$ galaxy
-  surveys},\ }\href {https://doi.org/10.1086/528674} {\bibfield  {journal}
-  {\bibinfo  {journal} {Astrophys. J.}\ }\textbf {\bibinfo {volume} {676}},\
-  \bibinfo {pages} {767} (\bibinfo {year} {2008})}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Nadler}\ \emph {et~al.}(2021)\citenamefont {Nadler},
   \citenamefont {Drlica-Wagner}, \citenamefont {Bechtol}, \citenamefont {Mau},
   \citenamefont {Wechsler} \emph {et~al.}}]{Nadler2021}%

@@ -1,0 +1,54 @@
+{
+  "units": {
+    "wavenumber": "Mpc^-1",
+    "matter_power": "Mpc^3",
+    "h": 0.6736,
+    "redshift": 0.0
+  },
+  "baseline_cosmology": "Planck18 (flat LCDM, ns=0.9649, sigma8=0.811)",
+  "normalization": "Fixed As=2.100e-09 at k <= kp (P_m = P_PL for k <= kp)",
+  "supported_window_Mpc": [
+    0.34,
+    10.0
+  ],
+  "interval_definitions": {
+    "mcmc_bands": "Exact sample-by-sample pointwise percentiles (2.5, 16, 50, 84, 97.5) from converged 4-chain AMH MCMC ensembles (n=6000 each)",
+    "profile_extrema": "Model-family pointwise min/max extrema over 15x15 BPL grid passing mock-calibrated 95% crit_95 cuts (not Bayesian posterior CI)"
+  },
+  "convergence_verification": {
+    "lf_only": {
+      "rhat_max": 1.0151,
+      "rhat_pmk_max": 1.0176,
+      "n_retained": 6000
+    },
+    "joint": {
+      "rhat_max": 1.042,
+      "rhat_pmk_max": 1.0327,
+      "n_retained": 6000
+    },
+    "joint_dmlim": {
+      "rhat_max": 1.0066,
+      "rhat_pmk_max": 1.0039,
+      "n_retained": 6000
+    }
+  },
+  "checks": {
+    "pl_ratio_max_dev": 0.0,
+    "unit_conversion_verified": true,
+    "quantile_monotonicity_verified": true
+  },
+  "sample_summary_ratios": {
+    "k_2_Mpc": {
+      "lf_q975": 10.707,
+      "joint_q975": 3.202,
+      "joint_dmlim_q975": 4.885,
+      "joint_prof95_max": 4.416
+    },
+    "k_5_Mpc": {
+      "lf_q975": 45.855,
+      "joint_q975": 9.516,
+      "joint_dmlim_q975": 17.737,
+      "joint_prof95_max": 16.779
+    }
+  }
+}

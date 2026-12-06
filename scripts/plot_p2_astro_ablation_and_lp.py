@@ -10,9 +10,15 @@ import numpy as np
 
 
 def main() -> None:
-    res_path = Path("/Users/amadeus/Documents/ChatGPT/论文/uvlf-clustering-bt/results/p2_ablation_20261204/p2_ablation_and_lp_results.json")
-    out_dir = res_path.parent
+    root = Path("/Users/amadeus/Documents/ChatGPT/论文/uvlf-clustering-bt")
+    res_path = root / "results" / "p2_ablation_20261204" / "p2_ablation_and_lp_results.json"
+    corr_path = root / "results" / "issue345_20261206" / "issue345_corrected_results.json"
+    out_dir = root / "paper" / "figures"
+    out_dir.mkdir(parents=True, exist_ok=True)
     d = json.loads(res_path.read_text(encoding="utf-8"))
+    d_corr = json.loads(corr_path.read_text(encoding="utf-8"))
+    lp_corr = d_corr["lp_consistency_audit"]["by_cut"]
+    assert d_corr["lp_consistency_audit"]["passed_strict_feasibility"], "LP consistency audit failed!"
 
     plt.rcParams.update(
         {
@@ -159,14 +165,22 @@ def main() -> None:
         lp9 = d["by_z"][zk]["lp_envelopes"]["stitched_9p18"]["single_threshold"]
         lp10 = d["by_z"][zk]["lp_envelopes"]["stitched_10p0"]["single_threshold"]
 
-        # PL deterministic horizontal guide across the z block
-        b_pl_det = sa["const_f1"]["b_lin"]["PL"][mk]["mean"]
+        # Exact same-basis 0.05-dex LP lookup
+        cut_key = f"z{zk}_M{mk}"
+        # PL deterministic horizontal guide across the z block (exact same-basis)
+        b_pl_det = lp_corr[cut_key]["PL"]["b_det_same_basis"]
         ax.hlines(b_pl_det, x0 - 0.5, x0 + 3.5, colors=colors["PL"], linestyles="--", lw=1.1, alpha=0.55)
 
         for imod, mod in enumerate(mod_order):
             xp = x0 + imod
             c = colors[mod]
-            b_det = sa["const_f1"]["b_lin"][mod][mk]["mean"]
+            rec_lp = lp_corr[cut_key][mod]
+            b_det = float(rec_lp["b_det_same_basis"])
+            u_lo, u_hi = rec_lp["uncon_nom_q1"]
+            m_lo, m_hi = rec_lp["mono_nom_q1"]
+            m10_lo, m10_hi = rec_lp["mono_1sig_M10"]
+            assert u_lo - 1e-9 <= m_lo - 1e-9 <= b_det <= m_hi + 1e-9 <= u_hi + 1e-9, f"LP mismatch {cut_key} {mod}"
+
             # Parametric moderate band (f>=0.2, sig<=0.9)
             p_vals = [
                 v["b_lin"][mod][mk]["mean"]
@@ -176,20 +190,15 @@ def main() -> None:
             ]
             p_lo, p_hi = min(p_vals), max(p_vals)
 
-            u_q1 = lp9[mod][mk]["uncon_q1"]
-            m_q1 = lp9[mod][mk]["mono_q1"]
-            m_10 = lp10[mod][mk]["mono_q1"]
-
-            # Plot Unconstrained Central LP (9.18 floor) as thin pale bar
-            ax.vlines(xp, u_q1["b_min"], u_q1["b_max"], color=c, alpha=0.25, lw=10.0)
-            # Monotonic Central LP (9.18 floor) as medium bar
-            ax.vlines(xp, m_q1["b_min"], m_q1["b_max"], color=c, alpha=0.45, lw=6.5)
-            # Monotonic LP with M >= 10^10 feedback floor as dark bracket
-            if m_10["feasible"]:
-                ax.vlines(xp - 0.14, m_10["b_min"], m_10["b_max"], color=c, alpha=0.95, lw=2.2)
+            # Plot Unconstrained Central LP (9.18 floor, same 0.05-dex basis) as thin pale bar
+            ax.vlines(xp, u_lo, u_hi, color=c, alpha=0.25, lw=10.0)
+            # Monotonic Central LP (9.18 floor, same 0.05-dex basis) as medium bar
+            ax.vlines(xp, m_lo, m_hi, color=c, alpha=0.45, lw=6.5)
+            # Monotonic LP with M >= 10^10 feedback floor (+1sig UVLF) as dark bracket
+            ax.vlines(xp - 0.14, m10_lo, m10_hi, color=c, alpha=0.95, lw=2.2)
             # Moderate parametric (f>=0.2, sig<=0.9) as solid darker core on right
             ax.vlines(xp + 0.14, p_lo, p_hi, color=c, alpha=0.95, lw=3.0)
-            # Deterministic SHAM marker
+            # Deterministic SHAM marker evaluated on exact same LP basis
             ax.plot(xp, b_det, marker="o", ms=5.5, color="white", markeredgecolor=c, markeredgewidth=1.8, zorder=5)
 
             short_m = {"PL": "PL", "BT1": "BT1", "BT1_ms2": "BT1m2", "BT3_ms25": "BT3"}[mod]
@@ -225,10 +234,10 @@ def main() -> None:
         y=0.97,
     )
 
-    out_pdf = out_dir / "fig_p2_astro_ablation_and_lp.pdf"
-    out_png = out_dir / "fig_p2_astro_ablation_and_lp.png"
+    out_pdf = out_dir / "fig3_astro_ablation_and_lp.pdf"
+    out_png = out_dir / "fig3_astro_ablation_and_lp.png"
     fig.savefig(out_pdf)
-    fig.savefig(out_png)
+    fig.savefig(out_png, dpi=300)
     plt.close(fig)
     print(f"[SAVED] {out_pdf}")
     print(f"[SAVED] {out_png}")
